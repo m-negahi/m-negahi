@@ -6,12 +6,13 @@ I build open-source packages for Laravel in PHP, Go, and Rust, and contribute to
 
 <a href="https://github.com/spirket"><img src="https://raw.githubusercontent.com/spirket/.github/main/profile/banner.jpg" alt="Spirket: open-source Laravel packages for PHP, Go, and Rust" width="100%"></a>
 
-[**Spirket**](https://spirket.github.io) is where I publish my packages. Each one has the same features in all three languages, and is free to use under the MIT License.
+[**Spirket**](https://spirket.github.io) is where I publish my packages. They have the same features in all three languages, and a new package comes to PHP first. All of them are free to use under the MIT License.
 
 - [**laravel-jalali**](https://github.com/spirket/laravel-jalali): Persian (Jalali, Shamsi) dates in models, validation, and queries.
 - [**laravel-sluggable-fa**](https://github.com/spirket/laravel-sluggable-fa): unique URL slugs from Persian text.
 - [**laravel-payamak**](https://github.com/spirket/laravel-payamak): text messages (SMS) through 16 Iranian providers.
 - [**laravel-pardakht**](https://github.com/spirket/laravel-pardakht): payments through 24 Iranian gateways, and buy now, pay later with 8 services.
+- [**laravel-card-to-card**](https://github.com/spirket/laravel-card-to-card): card to card payments that confirm themselves from the bank's deposit SMS. A first version, for PHP.
 
 ## Contributions to Laravel
 
