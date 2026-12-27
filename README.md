@@ -1,11 +1,16 @@
 # Hi, I'm Morteza Negahi
 
-I build open-source packages for Laravel in PHP, Go, and Rust, and publish them at [**Spirket**](https://spirket.github.io).
+I build open-source packages for Laravel in PHP, Go, and Rust, and contribute to Laravel itself.
 
-## Packages
+## Spirket
+
+<a href="https://github.com/spirket"><img src="https://raw.githubusercontent.com/spirket/.github/main/profile/banner.jpg" alt="Spirket: open-source Laravel packages for PHP, Go, and Rust" width="100%"></a>
+
+[**Spirket**](https://spirket.github.io) is where I publish my packages. Each one has the same features in all three languages, and is free to use under the MIT License.
 
 - [**laravel-jalali**](https://github.com/spirket/laravel-jalali): Persian (Jalali, Shamsi) dates in models, validation, and queries.
 - [**laravel-sluggable-fa**](https://github.com/spirket/laravel-sluggable-fa): unique URL slugs from Persian text.
+- [**laravel-payamak**](https://github.com/spirket/laravel-payamak): text messages (SMS) through 16 Iranian providers.
 
 ## Contributions to Laravel
 
