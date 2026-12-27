@@ -11,6 +11,7 @@ I build open-source packages for Laravel in PHP, Go, and Rust, and contribute to
 - [**laravel-jalali**](https://github.com/spirket/laravel-jalali): Persian (Jalali, Shamsi) dates in models, validation, and queries.
 - [**laravel-sluggable-fa**](https://github.com/spirket/laravel-sluggable-fa): unique URL slugs from Persian text.
 - [**laravel-payamak**](https://github.com/spirket/laravel-payamak): text messages (SMS) through 16 Iranian providers.
+- [**laravel-pardakht**](https://github.com/spirket/laravel-pardakht): online payments and buy now, pay later through 13 Iranian gateways.
 
 ## Contributions to Laravel
 
