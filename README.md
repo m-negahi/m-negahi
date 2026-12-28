@@ -69,6 +69,12 @@
 <p>The reader now sees <code>[1, 2]</code>, <code>[3, 4]</code> and <code>[5, 6]</code>. <a href="https://github.com/laravel/framework/pull/63096/files">Code and regression tests</a> · <a href="https://github.com/laravel/framework/pulls?q=is%3Apr+author%3Am-negahi">My other framework PRs</a></p>
 </details>
 
+<h3><img src="./assets/rust.svg" height="21" align="center" alt=""> Livewire Rust</h3>
+
+<p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/3">Nested components #3</a></strong> — I reproduced a bug that reset a child component’s state whenever its parent updated. The maintainer merged my regression test with a fix that gives each child a stable key.</p>
+
+<p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/4">Query strings #4</a></strong> — I fixed how pages read their own URL when you follow a link. String fields now keep values like <code>2024</code> and <code>true</code> as text.</p>
+
 <h3>Laravel Go &amp; Rust</h3>
 
 <p>I reported bugs in database queries and AI conversations with small examples the Laravel team could reproduce. The figures cover December 1–28, 2026 and include fixes, ports and documentation changes.</p>
