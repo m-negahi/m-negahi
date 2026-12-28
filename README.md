@@ -44,10 +44,11 @@
 
 <p><img src="./assets/chart.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
 
-<details>
-<summary>More projects · Next.js middleware and React notifications</summary>
+<p><img src="https://raw.githubusercontent.com/m-negahi/react-toast-fly/main/public/plane.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/react-toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React notifications for Persian and English interfaces, with promise updates, keyboard controls and scoped CSS. <a href="https://m-negahi.github.io/react-toast-fly/">Try the playground →</a></p>
 
-<p><a href="https://github.com/m-negahi/nextjs-modular-middleware"><strong>Next.js Modular Middleware</strong></a> chains middleware by request path. <a href="https://github.com/m-negahi/react-toast-fly"><strong>ToastFly</strong></a> adds customizable notifications to React apps with TypeScript and Tailwind CSS.</p>
+<details>
+<summary>Retired projects</summary>
+<p><strong>Next.js Modular Middleware</strong> is deprecated. <a href="https://github.com/m-negahi/nextjs-modular-middleware#migration">Migrate to native Next.js Proxy or Middleware</a>.</p>
 </details>
 
 <h2><img src="./assets/contribute.svg" height="25" align="center" alt=""> Open Source Contributions</h2>
