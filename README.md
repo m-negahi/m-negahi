@@ -1,99 +1,152 @@
 <h1>Morteza Negahi</h1>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg">
-  <img align="right" width="345" src="./assets/focus-light.svg" alt="Tech focus — Laravel (Rust, Go, PHP) 60%, databases 30%, AI 10%">
-</picture>
+<img align="right" width="29%" src="./assets/architecture.svg" alt="">
 
-<p><strong>Backend Engineer · Laravel Contributor</strong></p>
+<p><strong>Backend Engineer</strong> &nbsp;·&nbsp; <img src="./assets/laravel.svg" height="19" align="center" alt=""> <strong>Laravel Contributor</strong></p>
 
-<p>I maintain <a href="https://github.com/spirket">Spirket</a>, a collection of open-source Laravel packages for PHP, Go and Rust.</p>
+<p>I’ve spent <strong>15 years building software</strong>, including several years leading engineering teams and helping AI-native companies grow.</p>
 
-<p>I build payment and messaging tools for Iranian applications. My work on Laravel focuses on pagination, transaction retries and decimal precision.</p>
+<p>I maintain <a href="https://github.com/spirket"><strong>Spirket</strong></a>, where I build open-source Laravel packages in <strong>PHP, Go and Rust</strong>. I work on payments, messaging and the databases behind them.</p>
 
-<p><a href="#packages">Featured Projects</a> &nbsp; &nbsp; <a href="#open-source">Open Source Contributions</a> &nbsp; &nbsp; <a href="#stack">Tech Stack</a> &nbsp; &nbsp; <a href="https://laravel-news.com/@m-negahi">Laravel News</a> &nbsp; &nbsp; <a href="mailto:morteza.negahi.bu@gmail.com">Email</a></p>
+<p>
+  <a href="https://www.linkedin.com/in/morteza-negahi-ab6627179/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28" align="center"></a>
+  <a href="https://spirket.github.io/"><img src="./assets/spirket-docs.svg" alt="Spirket" height="28" align="center"></a>
+  <a href="https://dev.to/mnegahi"><img src="./assets/dev.svg" alt="DEV" height="28" align="center"></a>
+  <a href="https://medium.com/@morteza.negahi"><img src="./assets/medium.svg" alt="Medium" height="28" align="center"></a>
+  <a href="mailto:morteza.negahi.bu@gmail.com"><img src="./assets/email.svg" alt="Email" height="28" align="center"></a>
+</p>
 
-<br clear="both">
+<p><a href="#packages">Projects</a> &nbsp;·&nbsp; <a href="#open-source">Laravel contributions</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#stack">Tech stack</a></p>
 
 <a name="packages"></a>
-<h2><img src="./assets/spirket.png" height="27" align="center" alt=""> &nbsp;Featured Projects</h2>
-<a href="https://spirket.github.io"><img src="./assets/cover.png" width="100%" alt="Spirket — explore open-source Laravel packages"></a>
+<h2><img src="./assets/box.svg" height="26" align="center" alt=""> Featured projects</h2>
 
-<p><img src="./assets/pay.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-pardakht">Pardakht</a></strong> &nbsp; Integrate 24 payment gateways and 8 buy now, pay later services.</p>
+<p><a href="https://github.com/spirket"><img src="./assets/spirket.png" height="22" align="center" alt=""> <strong>Spirket</strong></a> &nbsp;·&nbsp; Five MIT-licensed Laravel packages for teams building products in Iran.</p>
 
-<p><img src="./assets/calendar.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-jalali">Jalali</a></strong> &nbsp; Validate Persian dates and use them in model fields and queries. <a href="https://laravel-news.com/community/laravel-jalali-persian-shamsi-dates-for-laravel-php-go-and-rust-20743">My Laravel News post ↗</a></p>
-
-<p><img src="./assets/sms.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-payamak">Payamak</a></strong> &nbsp; Send SMS through 16 Iranian providers with failover.</p>
+<p>
+  <img src="./assets/pay.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-pardakht">Pardakht</a></strong> — One API for 24 payment gateways and 8 buy now, pay later services.<br>
+  <img src="./assets/sms.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-payamak">Payamak</a></strong> — Send SMS through 16 providers with automatic failover.<br>
+  <img src="./assets/calendar.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-jalali">Jalali</a></strong> — Query a Persian calendar month using an index on a Gregorian date column.<br>
+  <img src="./assets/transfer.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-card-to-card">Card to Card</a></strong> — Match transfers to orders using the shop’s bank deposit messages.<br>
+  <img src="./assets/link.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-sluggable-fa">Sluggable FA</a></strong> — Turn Persian titles into stable URLs in Persian or Latin script.
+</p>
 
 <details>
-<summary>More from Spirket · Sluggable FA and Card to Card</summary>
-<p><img src="./assets/link.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-sluggable-fa">Sluggable FA</a></strong> &nbsp; Generate unique URLs from Persian titles in Persian script or Finglish.</p>
-<p><img src="./assets/transfer.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-card-to-card">Card to Card</a></strong> &nbsp; Match bank deposit messages to card transfers in PHP.</p>
+<summary>Design note · When is it safe to retry a payment or a text message?</summary>
+
+<p>Suppose a customer pays, but the gateway never answers the verification request. A cashier sees a timeout. Should they ask the customer to pay again?</p>
+
+<p><a href="https://github.com/spirket/laravel-pardakht#lost-answers"><strong>Pardakht</strong></a> records the outcome as <code>unknown</code>. A background job can verify the original payment again. If the gateway still can’t confirm the outcome, the order needs a manual check.</p>
+
+<p><a href="https://github.com/spirket/laravel-payamak#failover"><strong>Payamak</strong></a> can switch providers when one refuses a message. After a timeout, the first provider may already have sent it. By default, Payamak checks the delivery status where possible and stops if the outcome is uncertain.</p>
+
+<p><strong>For the design review</strong> — What evidence do we have that the first attempt failed? A timeout tells us only what the caller saw.</p>
 </details>
 
-<p><a href="https://spirket.github.io">Documentation ↗</a> &nbsp; · &nbsp; <a href="https://github.com/spirket">All repositories ↗</a></p>
+<p><img src="./assets/chart.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
+
+<details>
+<summary>More projects · Next.js middleware and React notifications</summary>
+
+<p><a href="https://github.com/m-negahi/nextjs-modular-middleware"><strong>Next.js Modular Middleware</strong></a> chains middleware by request path. <a href="https://github.com/m-negahi/react-toast-fly"><strong>ToastFly</strong></a> adds customizable notifications to React apps with TypeScript and Tailwind CSS.</p>
+</details>
 
 <a name="open-source"></a>
-<h2><img src="./assets/contribute.svg" height="26" align="center" alt=""> &nbsp;Open Source Contributions</h2>
+<h2><img src="./assets/contribute.svg" height="25" align="center" alt=""> Laravel contributions</h2>
 
-<p>I fixed a pagination bug in Laravel and a session lifetime error in Passport. Both pull requests were merged.</p>
-<ul>
-<li><img src="./assets/laravel.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/laravel/framework/pull/63096">Framework #63096</a></strong> · Queries with <code>orWhere</code> could repeat the same records across pages.</li>
-<li><img src="./assets/php.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/laravel/passport/pull/1727">Passport #1727</a></strong> · A session lifetime supplied as a string could cause a type error in Carbon.</li>
-</ul>
+<p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong>My merged pull requests</strong></p>
 
-<p><strong>Laravel Go &amp; Rust</strong> · As of December 28, 2026, the Laravel team had merged 19 PRs linked to my reports, including seven ports and one documentation update.</p>
+<p><img src="./assets/laravel.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/laravel/framework/pull/63096">Framework #63096</a></strong> — I fixed <code>cursorPaginate()</code> so a query with <code>orWhere</code> can reach every row without repeating earlier results.</p>
 
-<p>For example, I reported that an upsert could overwrite a different row in <a href="https://github.com/laravel/go-framework/issues/777">Go issue #777</a>. The team fixed it in <a href="https://github.com/laravel/go-framework/pull/826">Go #826</a> and ported the fix to <a href="https://github.com/laravel/rust-framework/pull/1428">Rust #1428</a>.</p>
+<p><img src="./assets/php.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/laravel/passport/pull/1727">Passport #1727</a></strong> — I fixed a type error on Laravel 11 when the session lifetime comes from configuration as a string.</p>
 
 <details>
-<summary><img src="./assets/laravel.svg" height="20" align="center" alt=""> &nbsp; Laravel Framework · 3 pull requests · 1 merged</summary>
-<p>With six matches and a page size of two, <code>cursorPaginate()</code> returned <code>[1, 2]</code>, then <code>[1, 3]</code> repeatedly. My <a href="https://github.com/laravel/framework/pull/63096">merged fix</a> lets the query reach all six records.</p>
-<p>Two other proposals closed without merging.</p>
-<ul><li><a href="https://github.com/laravel/framework/pull/63132">#63132</a> · Preserve numeric values in JSON updates on MySQL and MariaDB.</li>
-<li><a href="https://github.com/laravel/framework/pull/50558">#50558</a> · Allow selected IP addresses to bypass throttling.</li></ul>
+<summary>How six posts could trap a reader on the second page</summary>
+
+<p>With two posts per page, the query returned <code>[1, 2]</code>, then <code>[1, 3]</code> over and over. The cursor condition applied only to the last branch of the <code>OR</code>. I grouped the filters so the cursor applies to both.</p>
+
+<pre><code>WHERE (title = ? OR body = ?) AND id &gt; ?</code></pre>
+
+<p>The reader now sees <code>[1, 2]</code>, <code>[3, 4]</code> and <code>[5, 6]</code>. <a href="https://github.com/laravel/framework/pull/63096/files">Code and regression tests</a> · <a href="https://github.com/laravel/framework/pulls?q=is%3Apr+author%3Am-negahi">My other framework PRs</a></p>
 </details>
 
-<details>
-<summary><img src="./assets/go-wordmark.svg" height="20" align="center" alt=""> &nbsp; Laravel Go · 22 reports · 11 linked PRs</summary>
-<p><a href="https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-28">All Go reports</a> · Nine reports led to six merged fixes in Go and four ports to Rust. A separate PR updated the documentation.</p>
-<ul>
-<li>Go <a href="https://github.com/laravel/go-framework/issues/789">#789</a> → <a href="https://github.com/laravel/go-framework/pull/820">Write model values changed in place #820</a></li>
-<li>Go <a href="https://github.com/laravel/go-framework/issues/804">#804</a> → <a href="https://github.com/laravel/go-framework/pull/822">Apply relationship limits to each parent when filtering and counting #822</a></li>
-<li>Go <a href="https://github.com/laravel/go-framework/issues/790">#790</a> → <a href="https://github.com/laravel/go-framework/pull/823">Put a model's fields back when its transaction rolls back #823</a> · <a href="https://github.com/laravel/rust-framework/pull/1426">Rust port #1426</a></li>
-<li>Go <a href="https://github.com/laravel/go-framework/issues/777">#777</a> → <a href="https://github.com/laravel/go-framework/pull/826">Fail MySQL upserts that match another unique index #826</a> · <a href="https://github.com/laravel/rust-framework/pull/1428">Rust port #1428</a></li>
-<li>Go <a href="https://github.com/laravel/go-framework/issues/788">#788</a>, <a href="https://github.com/laravel/go-framework/issues/775">#775</a> → <a href="https://github.com/laravel/go-framework/pull/827">Create missing and null parents when updating a JSON path #827</a> · <a href="https://github.com/laravel/rust-framework/pull/1425">Rust port #1425</a></li>
-<li>Go <a href="https://github.com/laravel/go-framework/issues/908">#908</a>, <a href="https://github.com/laravel/go-framework/issues/907">#907</a>, <a href="https://github.com/laravel/go-framework/issues/906">#906</a> → <a href="https://github.com/laravel/go-framework/pull/973">Keep decimal amounts numeric in calculations and comparisons #973</a> · <a href="https://github.com/laravel/rust-framework/pull/1588">Rust port of #907 only · #1588</a></li>
-<li>Go <a href="https://github.com/laravel/go-framework/issues/776">#776</a> → <a href="https://github.com/laravel/go-framework/pull/999">Document the errors InsertOrIgnore may hide #999</a></li>
-</ul>
-</details>
+<h3>Laravel Go &amp; Rust · December 1–28, 2026</h3>
+
+<p>I reported bugs in database queries and AI conversations with small examples the Laravel team could reproduce. Their merged PRs include fixes, ports and documentation updates.</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/reports-dark.svg">
+    <img src="./assets/reports-light.svg" width="370" alt="I filed 37 reports, 22 in Laravel Go and 15 in Laravel Rust.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/merged-dark.svg">
+    <img src="./assets/merged-light.svg" width="370" alt="The Laravel team merged 19 linked pull requests, 10 in Go and 9 in Rust.">
+  </picture>
+</p>
+
+<p><img src="./assets/db.svg" height="21" align="center" alt=""> <strong><a href="https://github.com/laravel/go-framework/issues/790">A transaction retry skipped an order update</a></strong> — The database rolled back, but the model still thought the order was paid. On retry it skipped the write. <a href="https://github.com/laravel/go-framework/pull/823">Go fix</a> · <a href="https://github.com/laravel/rust-framework/pull/1426">Rust fix</a></p>
+
+<p><img src="./assets/ai.svg" height="21" align="center" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1373">Stopping an AI stream broke the next turn</a></strong> — The conversation stored a tool call without its result. The <a href="https://github.com/laravel/rust-framework/pull/1393">Rust fix</a> stores the pair together.</p>
 
 <details>
-<summary><img src="./assets/rust.svg" height="20" align="center" alt=""> &nbsp; Laravel Rust · 15 reports · 8 linked PRs</summary>
-<p><a href="https://github.com/laravel/rust-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-28">All Rust reports</a> · Six reports led to five merged PRs in Rust and three ports to Go.</p>
-<ul>
-<li>Rust <a href="https://github.com/laravel/rust-framework/issues/1351">#1351</a> → <a href="https://github.com/laravel/rust-framework/pull/1392">Deny tool calls waiting for approval when a new message arrives #1392</a> · <a href="https://github.com/laravel/go-framework/pull/800">Go port #800</a></li>
-<li>Rust <a href="https://github.com/laravel/rust-framework/issues/1373">#1373</a> → <a href="https://github.com/laravel/rust-framework/pull/1393">Store a step's tool calls together with their results #1393</a></li>
-<li>Rust <a href="https://github.com/laravel/rust-framework/issues/1360">#1360</a> → <a href="https://github.com/laravel/rust-framework/pull/1397">Check approval on the repaired tool call #1397</a></li>
-<li>Rust <a href="https://github.com/laravel/rust-framework/issues/1302">#1302</a>, <a href="https://github.com/laravel/rust-framework/issues/1301">#1301</a> → <a href="https://github.com/laravel/rust-framework/pull/1417">Read each joined model once in distinct eager limits and aggregates #1417</a> · <a href="https://github.com/laravel/go-framework/pull/815">Go port #815</a></li>
-<li>Rust <a href="https://github.com/laravel/rust-framework/issues/1477">#1477</a> → <a href="https://github.com/laravel/rust-framework/pull/1508">Explain that tool approval is confirmation, not authorization #1508</a> · <a href="https://github.com/laravel/go-framework/pull/919">Go port #919</a></li>
-</ul>
+<summary>My reports and the 19 related pull requests</summary>
+
+<p><a href="https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-28">All 22 Go reports</a> · <a href="https://github.com/laravel/rust-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-28">All 15 Rust reports</a></p>
+
+<table>
+  <tr><th align="left">Issue reports</th><th><img src="./assets/go-wordmark.svg" height="21" align="center" alt=""> Go PR</th><th><img src="./assets/rust.svg" height="19" align="center" alt=""> Rust PR</th></tr>
+  <tr><td>In-place model changes · Go <a href="https://github.com/laravel/go-framework/issues/789">#789</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/820">#820</a></td><td align="center">—</td></tr>
+  <tr><td>Per-parent relationship limits · Go <a href="https://github.com/laravel/go-framework/issues/804">#804</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/822">#822</a></td><td align="center">—</td></tr>
+  <tr><td>Transaction retries after rollback · Go <a href="https://github.com/laravel/go-framework/issues/790">#790</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/823">#823</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1426">#1426</a></td></tr>
+  <tr><td>Conflicting unique indexes on upsert · Go <a href="https://github.com/laravel/go-framework/issues/777">#777</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/826">#826</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1428">#1428</a></td></tr>
+  <tr><td>Nested JSON updates · Go <a href="https://github.com/laravel/go-framework/issues/788">#788</a>, <a href="https://github.com/laravel/go-framework/issues/775">#775</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/827">#827</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1425">#1425</a></td></tr>
+  <tr><td>Decimal arithmetic and comparisons · Go <a href="https://github.com/laravel/go-framework/issues/908">#908</a>, <a href="https://github.com/laravel/go-framework/issues/907">#907</a>, <a href="https://github.com/laravel/go-framework/issues/906">#906</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/973">#973</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1588">#1588</a></td></tr>
+  <tr><td>InsertOrIgnore documentation · Go <a href="https://github.com/laravel/go-framework/issues/776">#776</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/999">#999</a></td><td align="center">—</td></tr>
+  <tr><td>Pending tool approvals · Rust <a href="https://github.com/laravel/rust-framework/issues/1351">#1351</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/800">#800</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1392">#1392</a></td></tr>
+  <tr><td>Interrupted AI streams · Rust <a href="https://github.com/laravel/rust-framework/issues/1373">#1373</a></td><td align="center">—</td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1393">#1393</a></td></tr>
+  <tr><td>Repaired tool calls · Rust <a href="https://github.com/laravel/rust-framework/issues/1360">#1360</a></td><td align="center">—</td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1397">#1397</a></td></tr>
+  <tr><td>Distinct models after a join · Rust <a href="https://github.com/laravel/rust-framework/issues/1302">#1302</a>, <a href="https://github.com/laravel/rust-framework/issues/1301">#1301</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/815">#815</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1417">#1417</a></td></tr>
+  <tr><td>Tool authorization guide · Rust <a href="https://github.com/laravel/rust-framework/issues/1477">#1477</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/919">#919</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1508">#1508</a></td></tr>
+</table>
+
+<p>Rust #1588 addresses the SQLite case in Go #907. The Go change covers all three decimal reports.</p>
 </details>
+
+<a name="writing"></a>
+<h2><img src="./assets/book.svg" height="25" align="center" alt=""> Writing &amp; documentation</h2>
+
+<p><a href="https://dev.to/mnegahi"><img src="./assets/dev.svg" alt="DEV" height="24" align="center"></a> &nbsp; <a href="https://dev.to/mnegahi/four-ways-jalali-dates-go-wrong-in-laravel-php-go-and-rust-1o9h">Four ways Jalali dates go wrong in Laravel</a></p>
+<p><a href="https://medium.com/@morteza.negahi"><img src="./assets/medium.svg" alt="Medium" height="24" align="center"></a> &nbsp; <a href="https://medium.com/@morteza.negahi/jalali-dates-in-laravel-go-and-laravel-rust-aee1c1e9609a">Jalali dates in Laravel Go and Rust</a> · <a href="https://medium.com/@morteza.negahi/change-csrf-missmatch-message-in-laravel-11-c44659f76a7d">Custom CSRF error messages in Laravel 11</a></p>
+<p><a href="https://laravel-news.com/@m-negahi"><img src="./assets/laravel-news.svg" alt="Laravel News" height="24" align="center"></a> &nbsp; <a href="https://laravel-news.com/community/laravel-jalali-persian-shamsi-dates-for-laravel-php-go-and-rust-20743">Introducing Laravel Jalali</a> · Community post</p>
+<p><a href="https://spirket.github.io/"><img src="./assets/spirket-docs.svg" alt="Spirket" height="24" align="center"></a> &nbsp; <a href="https://spirket.github.io/packages/">Package documentation and installation guides</a></p>
 
 <a name="stack"></a>
-<h2><img src="./assets/stack.svg" height="27" align="center" alt=""> &nbsp;Tech Stack</h2>
+<h2><img src="./assets/stack.svg" height="26" align="center" alt=""> Tech stack</h2>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img width="100%" src="./assets/stack-light.svg" alt="Languages — PHP, Go, Rust. Frameworks — Laravel, Gin, Echo, Fiber, FastAPI. Databases — PostgreSQL, MongoDB. Frontend — Next.js, Nuxt.js, Tailwind CSS. DevOps — Linux, Docker, Kubernetes, Git, CI/CD. AI — AI tools, Laravel AI SDK">
-</picture>
+<table>
+  <tr>
+    <th width="280" align="center"><img src="./assets/php.svg" height="32" alt=""><br><a href="https://github.com/laravel/framework">Laravel PHP</a></th>
+    <th width="280" align="center"><img src="./assets/go-wordmark.svg" height="32" alt=""><br><a href="https://github.com/laravel/go-framework">Laravel Go</a></th>
+    <th width="280" align="center"><img src="./assets/rust.svg" height="32" alt=""><br><a href="https://github.com/laravel/rust-framework">Laravel Rust</a></th>
+  </tr>
+  <tr>
+    <td align="center">Composer<br>PHPUnit<br>PHPStan<br>Pint</td>
+    <td align="center">Go modules<br>go test<br>go vet<br>gofmt</td>
+    <td align="center">Cargo<br>cargo test<br>Clippy<br>rustfmt</td>
+  </tr>
+</table>
+
+<p>See how I use these tools in <a href="https://github.com/spirket/laravel-jalali/blob/main/.github/workflows/tests.yml">Jalali’s CI workflow</a>.</p>
+
+<p><img src="./assets/db.svg" height="20" align="center" alt=""> <strong>Data</strong> &nbsp; PostgreSQL · MySQL · SQLite · MongoDB · Redis · InfluxDB</p>
+<p><img src="./assets/ai.svg" height="20" align="center" alt=""> <strong>AI</strong> &nbsp; Laravel AI SDK · Tool calling · Streaming · Conversation history</p>
+<p><img src="./assets/docker.svg" height="21" align="center" alt=""> <strong>Infrastructure</strong> &nbsp; Linux · Docker · Kubernetes · GitHub Actions</p>
 
 <details>
-<summary>Explore my work by technical area</summary>
-<table>
-<tr><th align="left">Area</th><th align="left">Selected work</th></tr>
-<tr><td>Database reliability</td><td><a href="https://github.com/laravel/go-framework/issues/906">Decimal arithmetic in MariaDB</a> · <a href="https://github.com/laravel/go-framework/issues/908">PostgreSQL numeric comparisons</a></td></tr>
-<tr><td>AI integrations</td><td><a href="https://github.com/laravel/rust-framework/issues/1373">Conversation history after an interrupted stream</a> · <a href="https://github.com/laravel/rust-framework/pull/1393">Laravel’s merged fix</a></td></tr>
-<tr><td>Localization</td><td><a href="https://github.com/spirket/laravel-jalali">Jalali dates</a> · <a href="https://github.com/spirket/laravel-sluggable-fa">Persian URL slugs</a></td></tr>
-</table>
+<summary>Other frameworks and frontend tools</summary>
+
+<p><img src="./assets/go-wordmark.svg" height="24" align="center" alt=""> <strong>Go</strong> &nbsp; Gin · Echo · Fiber</p>
+<p><img src="./assets/fastapi.svg" height="20" align="center" alt=""> <strong>Python</strong> &nbsp; FastAPI</p>
+<p><img src="./assets/tailwindcss.svg" height="20" align="center" alt=""> <strong>Frontend</strong> &nbsp; Next.js · Nuxt.js · React · Tailwind CSS</p>
 </details>

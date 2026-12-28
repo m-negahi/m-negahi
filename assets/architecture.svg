@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" fill="none">
+  <title>Laravel and the layers of a backend</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffb062"/><stop offset=".46" stop-color="#ff655d"/><stop offset="1" stop-color="#e62259"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#c33553"/><stop offset=".47" stop-color="#ff665a"/><stop offset=".54" stop-color="#af184d"/><stop offset="1" stop-color="#752052"/>
+    </linearGradient>
+    <linearGradient id="aqua" x1="0" y1="0" x2=".95" y2="1">
+      <stop stop-color="#acffdd"/><stop offset=".4" stop-color="#25dcce"/><stop offset="1" stop-color="#009bc9"/>
+    </linearGradient>
+    <linearGradient id="aqua-edge">
+      <stop stop-color="#0b889b"/><stop offset=".46" stop-color="#1ebdc7"/><stop offset=".54" stop-color="#106895"/><stop offset="1" stop-color="#134a7e"/>
+    </linearGradient>
+    <linearGradient id="violet">
+      <stop stop-color="#d0a6ff"/><stop offset=".48" stop-color="#9870fa"/><stop offset="1" stop-color="#5763e9"/>
+    </linearGradient>
+    <linearGradient id="violet-edge">
+      <stop stop-color="#7651d0"/><stop offset=".47" stop-color="#9f67e7"/><stop offset=".54" stop-color="#523dba"/><stop offset="1" stop-color="#363082"/>
+    </linearGradient>
+    <path id="face" d="M-84-5 -9-45Q0-50 9-45L84-5Q93 0 84 5L9 45Q0 50-9 45L-84 5Q-93 0-84-5Z"/>
+    <path id="side" d="M-88.5 0V14Q-88.5 17-84 19L-9 59Q0 64 9 59L84 19Q88.5 17 88.5 14V0L0 44Z"/>
+    <g id="leds" transform="matrix(1 -.533 0 1 50 30)">
+      <path d="M0 0h12" stroke="white" stroke-width="2.8" stroke-linecap="round"/>
+      <circle cx="19" r="1.7" fill="#fff"/><circle cx="25" r="1.7" fill="#fff"/>
+    </g>
+    <g id="cube">
+      <path d="M0-12 12-6V7L0 13-12 7V-6Z" fill="currentColor"/>
+      <path d="M0 0 12-6V7L0 13Z" fill="#250b51" opacity=".34"/>
+      <path d="M0 0 12-6 0-12-12-6Z" fill="white" opacity=".4"/>
+    </g>
+    <path id="spark" d="M0-11Q1-1 10 0Q1 1 0 11Q-1 1-10 0Q-1-1 0-11Z"/>
+  </defs>
+
+  <g transform="translate(162 78)">
+    <g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-29 86-94 121-136 99V49L-98 29V-24L-62-43M40 95 92 123 135 100V53L109 39V-1L82-16" stroke="#8289bf" stroke-dasharray="3 6" opacity=".65"/>
+      <path d="M-44 97-93 71V53L-126 35V9M37 121 106 85V68L136 52" stroke="#9e79ec"/>
+      <path d="M-40 54-116 94V108L-72 132M68 35 93 21V-9L123-25" stroke="#24bcbb"/>
+      <path d="M-68 1-111-21V-36M72 89 112 110V127" stroke="#f49758"/>
+      <g fill="#ffb454" stroke="#f8894d">
+        <circle cx="-111" cy="-36" r="4"/><circle cx="112" cy="127" r="4"/>
+      </g>
+      <g fill="#b495ff" stroke="#8765df">
+        <circle cx="-126" cy="9" r="4"/><circle cx="-93" cy="71" r="3"/><circle cx="136" cy="52" r="4"/>
+      </g>
+      <g fill="#5befd1" stroke="#18aca5">
+        <circle cx="-72" cy="132" r="4"/><circle cx="93" cy="21" r="3"/><circle cx="123" cy="-25" r="4"/>
+      </g>
+    </g>
+    <use href="#face" y="117" fill="#6451bc" opacity=".10"/>
+    <g transform="translate(0 96)">
+      <use href="#side" fill="url(#violet-edge)"/>
+      <use href="#face" fill="url(#violet)" stroke="#d7afff" stroke-width="1.4"/>
+      <use href="#leds"/>
+    </g>
+    <g transform="translate(0 48)">
+      <use href="#side" fill="url(#aqua-edge)"/>
+      <use href="#face" fill="url(#aqua)" stroke="#7cf9ec" stroke-width="1.4"/>
+      <use href="#leds"/>
+    </g>
+    <use href="#side" fill="url(#edge)"/>
+    <use href="#face" fill="url(#top)" stroke="#ffb18e" stroke-width="1.4"/>
+    <use href="#leds"/>
+    <g stroke="#fff9ef" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-42-9-24-18-6-9-24 0Z M-42-9V9L-6 28 31 9V-1L47-9V-19L30-28 13-19V-9L-6 1V-9 M-24 0V10L13-9 31-1 M-24 10-6 19 31-1 M-6 19V28 M13-19 31-10 47-19 M31-10V-1"/>
+    </g>
+    <use href="#cube" x="-112" y="111" color="#24d9b8"/>
+    <use href="#cube" x="125" y="21" color="#ae85ff"/>
+    <use href="#cube" transform="translate(73 -37) scale(.71)" color="#ff9e43"/>
+    <use href="#spark" x="-69" y="-35" fill="#ffb639"/>
+    <use href="#spark" transform="translate(-51 -47) scale(.52)" fill="#ff7461"/>
+    <use href="#spark" x="94" y="143" fill="#a884fa"/>
+    <use href="#spark" transform="translate(-134 73) scale(.67)" fill="#2ccebe"/>
+    <circle cx="-56" cy="148" r="2.6" fill="#ffad46"/>
+    <circle cx="50" cy="148" r="2.8" fill="#25c8d0"/>
+  </g>
+</svg>

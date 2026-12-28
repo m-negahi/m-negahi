@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="28" viewBox="0 0 132 28" fill="white">
+  <title>Laravel News</title>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e6483c"/><stop offset="1" stop-color="#ba302c"/></linearGradient>
+  <rect x=".5" y=".5" width="131" height="27" rx="5" fill="url(#bg)" stroke="#e6483c"/>
+  <path d="M8 7v14h6m2 0V7l9 14V7" stroke="white" fill="none" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="32" y="19" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold">Laravel News</text>
+</svg>
