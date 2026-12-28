@@ -6,7 +6,7 @@
 
 <p>I’ve spent <strong>15 years building software</strong>, including several years leading engineering teams and helping AI-native companies grow.</p>
 
-<p>I maintain <a href="https://github.com/spirket"><strong>Spirket</strong></a>, where I build open-source Laravel packages in <strong>PHP, Go and Rust</strong>. I work on payments, messaging and the databases behind them.</p>
+<p>I maintain <a href="https://github.com/spirket"><strong>Spirket</strong></a>, where I build open-source Laravel and JavaScript packages in <strong>PHP, Go, Rust and TypeScript</strong>. I work on payments, messaging and the databases behind them.</p>
 
 <p>
   <a href="https://www.linkedin.com/in/morteza-negahi-ab6627179/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28" align="center"></a>
@@ -20,7 +20,7 @@
 
 <h2><img src="./assets/box.svg" height="26" align="center" alt=""> Featured projects</h2>
 
-<p><a href="https://github.com/spirket"><img src="./assets/spirket.png" height="22" align="center" alt=""> <strong>Spirket</strong></a> &nbsp;·&nbsp; Five MIT-licensed Laravel packages for teams building products in Iran.</p>
+<p><a href="https://github.com/spirket"><img src="./assets/spirket.png" height="22" align="center" alt=""> <strong>Spirket</strong></a> &nbsp;·&nbsp; MIT-licensed tools for Laravel and JavaScript, with interactive examples and bilingual guides.</p>
 
 <p>
   <img src="./assets/pay.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-pardakht">Pardakht</a></strong> — One API for 24 payment gateways and 8 buy now, pay later services.<br>
@@ -44,7 +44,7 @@
 
 <p><img src="./assets/chart.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
 
-<p><img src="https://raw.githubusercontent.com/m-negahi/react-toast-fly/main/public/plane.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/react-toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with RTL and LTR support, with promise updates, keyboard controls and scoped CSS. <a href="https://m-negahi.github.io/react-toast-fly/">Try the playground →</a></p>
+<p><img src="https://raw.githubusercontent.com/m-negahi/toast-fly/main/public/plane.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with RTL and LTR support, promise updates, keyboard controls and scoped CSS. <a href="https://spirket.github.io/toast-fly/playground/">Try the playground →</a></p>
 
 <details>
 <summary>Retired projects</summary>
