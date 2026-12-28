@@ -44,7 +44,7 @@
 
 <p><img src="./assets/chart.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
 
-<p><img src="https://raw.githubusercontent.com/m-negahi/react-toast-fly/main/public/plane.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/react-toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React notifications for Persian and English interfaces, with promise updates, keyboard controls and scoped CSS. <a href="https://m-negahi.github.io/react-toast-fly/">Try the playground →</a></p>
+<p><img src="https://raw.githubusercontent.com/m-negahi/react-toast-fly/main/public/plane.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/react-toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with RTL and LTR support, with promise updates, keyboard controls and scoped CSS. <a href="https://m-negahi.github.io/react-toast-fly/">Try the playground →</a></p>
 
 <details>
 <summary>Retired projects</summary>
