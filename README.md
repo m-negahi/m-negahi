@@ -2,7 +2,7 @@
 
 <img align="right" width="29%" src="./assets/architecture.svg" alt="">
 
-<p><strong>Backend Engineer</strong> &nbsp;·&nbsp; <img src="./assets/laravel.svg" height="19" align="center" alt=""> <strong>Laravel Contributor</strong></p>
+<p><strong>Backend Engineer</strong> &nbsp;·&nbsp; <img src="./assets/laravel.svg" height="19" align="center" alt="">&nbsp;<strong>Laravel&nbsp;Contributor</strong></p>
 
 <p>I’ve spent <strong>15 years building software</strong>, including several years leading engineering teams and helping AI-native companies grow.</p>
 
@@ -16,9 +16,8 @@
   <a href="mailto:morteza.negahi.bu@gmail.com"><img src="./assets/email.svg" alt="Email" height="28" align="center"></a>
 </p>
 
-<p><a href="#packages">Projects</a> &nbsp;·&nbsp; <a href="#open-source">Laravel contributions</a> &nbsp;·&nbsp; <a href="#writing">Writing</a> &nbsp;·&nbsp; <a href="#stack">Tech stack</a></p>
+<p><a href="#user-content--featured-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content--laravel-contributions">Contributions</a> &nbsp;·&nbsp; <a href="#user-content--writing--documentation">Writing</a> &nbsp;·&nbsp; <a href="#user-content--tech-stack">Stack</a></p>
 
-<a name="packages"></a>
 <h2><img src="./assets/box.svg" height="26" align="center" alt=""> Featured projects</h2>
 
 <p><a href="https://github.com/spirket"><img src="./assets/spirket.png" height="22" align="center" alt=""> <strong>Spirket</strong></a> &nbsp;·&nbsp; Five MIT-licensed Laravel packages for teams building products in Iran.</p>
@@ -51,14 +50,13 @@
 <p><a href="https://github.com/m-negahi/nextjs-modular-middleware"><strong>Next.js Modular Middleware</strong></a> chains middleware by request path. <a href="https://github.com/m-negahi/react-toast-fly"><strong>ToastFly</strong></a> adds customizable notifications to React apps with TypeScript and Tailwind CSS.</p>
 </details>
 
-<a name="open-source"></a>
 <h2><img src="./assets/contribute.svg" height="25" align="center" alt=""> Laravel contributions</h2>
 
 <p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong>My merged pull requests</strong></p>
 
-<p><img src="./assets/laravel.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/laravel/framework/pull/63096">Framework #63096</a></strong> — I fixed <code>cursorPaginate()</code> so a query with <code>orWhere</code> can reach every row without repeating earlier results.</p>
+<p><img src="./assets/laravel.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/laravel/framework/pull/63096">Framework #63096</a></strong> — I fixed a bug that made <code>cursorPaginate()</code> repeat rows in queries with <code>orWhere</code>.</p>
 
-<p><img src="./assets/php.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/laravel/passport/pull/1727">Passport #1727</a></strong> — I fixed a type error on Laravel 11 when the session lifetime comes from configuration as a string.</p>
+<p><img src="./assets/php.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/laravel/passport/pull/1727">Passport #1727</a></strong> — I fixed a Laravel 11 type error when the configured session lifetime was a string.</p>
 
 <details>
 <summary>How six posts could trap a reader on the second page</summary>
@@ -70,9 +68,9 @@
 <p>The reader now sees <code>[1, 2]</code>, <code>[3, 4]</code> and <code>[5, 6]</code>. <a href="https://github.com/laravel/framework/pull/63096/files">Code and regression tests</a> · <a href="https://github.com/laravel/framework/pulls?q=is%3Apr+author%3Am-negahi">My other framework PRs</a></p>
 </details>
 
-<h3>Laravel Go &amp; Rust · December 1–28, 2026</h3>
+<h3>Laravel Go &amp; Rust</h3>
 
-<p>I reported bugs in database queries and AI conversations with small examples the Laravel team could reproduce. Their merged PRs include fixes, ports and documentation updates.</p>
+<p>I reported bugs in database queries and AI conversations with small examples the Laravel team could reproduce. The figures cover December 1–28, 2026 and include fixes, ports and documentation changes.</p>
 
 <p align="center">
   <picture>
@@ -113,7 +111,6 @@
 <p>Rust #1588 addresses the SQLite case in Go #907. The Go change covers all three decimal reports.</p>
 </details>
 
-<a name="writing"></a>
 <h2><img src="./assets/book.svg" height="25" align="center" alt=""> Writing &amp; documentation</h2>
 
 <p><a href="https://dev.to/mnegahi"><img src="./assets/dev.svg" alt="DEV" height="24" align="center"></a> &nbsp; <a href="https://dev.to/mnegahi/four-ways-jalali-dates-go-wrong-in-laravel-php-go-and-rust-1o9h">Four ways Jalali dates go wrong in Laravel</a></p>
@@ -121,18 +118,17 @@
 <p><a href="https://laravel-news.com/@m-negahi"><img src="./assets/laravel-news.svg" alt="Laravel News" height="24" align="center"></a> &nbsp; <a href="https://laravel-news.com/community/laravel-jalali-persian-shamsi-dates-for-laravel-php-go-and-rust-20743">Introducing Laravel Jalali</a> · Community post</p>
 <p><a href="https://spirket.github.io/"><img src="./assets/spirket-docs.svg" alt="Spirket" height="24" align="center"></a> &nbsp; <a href="https://spirket.github.io/packages/">Package documentation and installation guides</a></p>
 
-<a name="stack"></a>
 <h2><img src="./assets/stack.svg" height="26" align="center" alt=""> Tech stack</h2>
 
 <table>
   <tr>
-    <th width="280" align="center"><img src="./assets/php.svg" height="32" alt=""><br><a href="https://github.com/laravel/framework">Laravel PHP</a></th>
-    <th width="280" align="center"><img src="./assets/go-wordmark.svg" height="32" alt=""><br><a href="https://github.com/laravel/go-framework">Laravel Go</a></th>
-    <th width="280" align="center"><img src="./assets/rust.svg" height="32" alt=""><br><a href="https://github.com/laravel/rust-framework">Laravel Rust</a></th>
+    <th width="280" align="center"><img src="./assets/php.svg" height="32" alt=""><br><a href="https://github.com/laravel/framework">Laravel<br>PHP</a></th>
+    <th width="280" align="center"><img src="./assets/go-wordmark.svg" height="32" alt=""><br><a href="https://github.com/laravel/go-framework">Laravel<br>Go</a></th>
+    <th width="280" align="center"><img src="./assets/rust.svg" height="32" alt=""><br><a href="https://github.com/laravel/rust-framework">Laravel<br>Rust</a></th>
   </tr>
   <tr>
     <td align="center">Composer<br>PHPUnit<br>PHPStan<br>Pint</td>
-    <td align="center">Go modules<br>go test<br>go vet<br>gofmt</td>
+    <td align="center">go mod<br>go test<br>go vet<br>gofmt</td>
     <td align="center">Cargo<br>cargo test<br>Clippy<br>rustfmt</td>
   </tr>
 </table>
