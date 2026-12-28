@@ -16,7 +16,7 @@
   <a href="mailto:morteza.negahi.bu@gmail.com"><img src="./assets/email.svg" alt="Email" height="28" align="center"></a>
 </p>
 
-<p><a href="#user-content--featured-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content--laravel-contributions">Contributions</a> &nbsp;·&nbsp; <a href="#user-content--writing--documentation">Writing</a> &nbsp;·&nbsp; <a href="#user-content--tech-stack">Stack</a></p>
+<p><a href="#user-content--featured-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content--open-source-contributions">Contributions</a> &nbsp;·&nbsp; <a href="#user-content--writing--documentation">Writing</a> &nbsp;·&nbsp; <a href="#user-content--tech-stack">Stack</a></p>
 
 <h2><img src="./assets/box.svg" height="26" align="center" alt=""> Featured projects</h2>
 
@@ -50,9 +50,9 @@
 <p><a href="https://github.com/m-negahi/nextjs-modular-middleware"><strong>Next.js Modular Middleware</strong></a> chains middleware by request path. <a href="https://github.com/m-negahi/react-toast-fly"><strong>ToastFly</strong></a> adds customizable notifications to React apps with TypeScript and Tailwind CSS.</p>
 </details>
 
-<h2><img src="./assets/contribute.svg" height="25" align="center" alt=""> Laravel contributions</h2>
+<h2><img src="./assets/contribute.svg" height="25" align="center" alt=""> Open Source Contributions</h2>
 
-<p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong>My merged pull requests</strong></p>
+<p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong>My merged Laravel pull requests</strong></p>
 
 <p><img src="./assets/laravel.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/laravel/framework/pull/63096">Framework #63096</a></strong> — I fixed a bug that made <code>cursorPaginate()</code> repeat rows in queries with <code>orWhere</code>.</p>
 
