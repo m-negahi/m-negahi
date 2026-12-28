@@ -5,13 +5,13 @@
   <img align="right" width="345" src="./assets/focus-light.svg" alt="Tech focus — Laravel (Rust, Go, PHP) 60%, databases 30%, AI 10%">
 </picture>
 
-<p><strong>CTO · Backend Engineer · Laravel Contributor</strong></p>
+<p><strong>Backend Engineer · Laravel Contributor</strong></p>
 
-<p>I lead engineering at multiple companies and maintain <a href="https://github.com/spirket">Spirket</a>, a collection of open-source Laravel packages for PHP, Go and Rust.</p>
+<p>I maintain <a href="https://github.com/spirket">Spirket</a>, a collection of open-source Laravel packages for PHP, Go and Rust.</p>
 
-<p>I build payment and messaging tools for Iranian applications. In Laravel itself, I work on issues that can change which records a query returns or how much money a database stores.</p>
+<p>I build payment and messaging tools for Iranian applications. My work on Laravel focuses on pagination, transaction retries and decimal precision.</p>
 
-<p><a href="#packages">Featured Projects</a> &nbsp; &nbsp; <a href="#open-source">Open Source Contributions</a> &nbsp; &nbsp; <a href="#stack">Tech Stack</a> &nbsp; &nbsp; <a href="mailto:morteza.negahi.bu@gmail.com">Email</a></p>
+<p><a href="#packages">Featured Projects</a> &nbsp; &nbsp; <a href="#open-source">Open Source Contributions</a> &nbsp; &nbsp; <a href="#stack">Tech Stack</a> &nbsp; &nbsp; <a href="https://laravel-news.com/@m-negahi">Laravel News</a> &nbsp; &nbsp; <a href="mailto:morteza.negahi.bu@gmail.com">Email</a></p>
 
 <br clear="both">
 
@@ -21,7 +21,7 @@
 
 <p><img src="./assets/pay.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-pardakht">Pardakht</a></strong> &nbsp; Integrate 24 payment gateways and 8 buy now, pay later services.</p>
 
-<p><img src="./assets/calendar.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-jalali">Jalali</a></strong> &nbsp; Validate Persian dates and use them in model fields and queries.</p>
+<p><img src="./assets/calendar.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-jalali">Jalali</a></strong> &nbsp; Validate Persian dates and use them in model fields and queries. <a href="https://laravel-news.com/community/laravel-jalali-persian-shamsi-dates-for-laravel-php-go-and-rust-20743">My Laravel News post ↗</a></p>
 
 <p><img src="./assets/sms.svg" height="25" align="center" alt=""> &nbsp; <strong><a href="https://github.com/spirket/laravel-payamak">Payamak</a></strong> &nbsp; Send SMS through 16 Iranian providers with failover.</p>
 
