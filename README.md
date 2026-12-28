@@ -2,62 +2,29 @@
 
 <img align="right" width="29%" src="./assets/architecture.svg" alt="">
 
-<p><strong>Backend Engineer</strong> &nbsp;·&nbsp; <img src="./assets/laravel.svg" height="19" align="center" alt="">&nbsp;<strong>Laravel&nbsp;Contributor</strong></p>
+<p><strong>Backend Engineer</strong> &nbsp;·&nbsp; <img src="./assets/laravel.svg" height="19" align="absmiddle" alt="">&nbsp;<strong>Laravel&nbsp;Contributor</strong></p>
 
 <p>I’ve spent <strong>15 years building software</strong>, including several years leading engineering teams and helping AI-native companies grow.</p>
 
 <p>I maintain <a href="https://github.com/spirket"><strong>Spirket</strong></a>, where I build open-source Laravel and JavaScript packages in <strong>PHP, Go, Rust and TypeScript</strong>. I work on payments, messaging and the databases behind them.</p>
 
 <p>
-  <a href="https://www.linkedin.com/in/morteza-negahi-ab6627179/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28" align="center"></a>
-  <a href="https://spirket.github.io/"><img src="./assets/spirket-docs.svg" alt="Spirket" height="28" align="center"></a>
-  <a href="https://dev.to/mnegahi"><img src="./assets/dev.svg" alt="DEV" height="28" align="center"></a>
-  <a href="https://medium.com/@morteza.negahi"><img src="./assets/medium.svg" alt="Medium" height="28" align="center"></a>
-  <a href="mailto:morteza.negahi.bu@gmail.com"><img src="./assets/email.svg" alt="Email" height="28" align="center"></a>
+  <a href="https://www.linkedin.com/in/morteza-negahi-ab6627179/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28" align="absmiddle"></a>
+  <a href="https://spirket.github.io/"><img src="./assets/spirket-docs.svg" alt="Spirket" height="28" align="absmiddle"></a>
+  <a href="https://dev.to/mnegahi"><img src="./assets/dev.svg" alt="DEV" height="28" align="absmiddle"></a>
+  <a href="https://medium.com/@morteza.negahi"><img src="./assets/medium.svg" alt="Medium" height="28" align="absmiddle"></a>
+  <a href="mailto:morteza.negahi.bu@gmail.com"><img src="./assets/email.svg" alt="Email" height="28" align="absmiddle"></a>
 </p>
 
-<p><a href="#user-content--featured-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content--open-source-contributions">Contributions</a> &nbsp;·&nbsp; <a href="#user-content--writing--documentation">Writing</a> &nbsp;·&nbsp; <a href="#user-content--tech-stack">Stack</a></p>
+<p><a href="#user-content--open-source-contributions">Contributions</a> &nbsp;·&nbsp; <a href="#user-content--featured-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content--writing--documentation">Writing</a> &nbsp;·&nbsp; <a href="#user-content--tech-stack">Stack</a></p>
 
-<h2><img src="./assets/box.svg" height="26" align="center" alt=""> Featured projects</h2>
+<h2><img src="./assets/contribute.svg" height="25" align="absmiddle" alt=""> Open Source Contributions</h2>
 
-<p><a href="https://github.com/spirket"><img src="./assets/spirket.png" height="22" align="center" alt=""> <strong>Spirket</strong></a> &nbsp;·&nbsp; MIT-licensed tools for Laravel and JavaScript, with interactive examples and bilingual guides.</p>
+<p><img src="./assets/merge.svg" height="20" align="absmiddle" alt=""> <strong>My merged Laravel pull requests</strong></p>
 
-<p>
-  <img src="./assets/pay.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-pardakht">Pardakht</a></strong> — One API for 24 payment gateways and 8 buy now, pay later services.<br>
-  <img src="./assets/sms.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-payamak">Payamak</a></strong> — Send SMS through 16 providers with automatic failover.<br>
-  <img src="./assets/calendar.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-jalali">Jalali</a></strong> — Query a Persian calendar month using an index on a Gregorian date column.<br>
-  <img src="./assets/transfer.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-card-to-card">Card to Card</a></strong> — Match transfers to orders using the shop’s bank deposit messages.<br>
-  <img src="./assets/link.svg" height="21" align="center" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-sluggable-fa">Sluggable FA</a></strong> — Turn Persian titles into stable URLs in Persian or Latin script.
-</p>
+<p><img src="./assets/laravel.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/framework/pull/63096">Framework #63096</a></strong> — I fixed a bug that made <code>cursorPaginate()</code> repeat rows in queries with <code>orWhere</code>.</p>
 
-<details>
-<summary>Design note · When is it safe to retry a payment or a text message?</summary>
-
-<p>Suppose a customer pays, but the gateway never answers the verification request. A cashier sees a timeout. Should they ask the customer to pay again?</p>
-
-<p><a href="https://github.com/spirket/laravel-pardakht#lost-answers"><strong>Pardakht</strong></a> records the outcome as <code>unknown</code>. A background job can verify the original payment again. If the gateway still can’t confirm the outcome, the order needs a manual check.</p>
-
-<p><a href="https://github.com/spirket/laravel-payamak#failover"><strong>Payamak</strong></a> can switch providers when one refuses a message. After a timeout, the first provider may already have sent it. By default, Payamak checks the delivery status where possible and stops if the outcome is uncertain.</p>
-
-<p><strong>For the design review</strong> — What evidence do we have that the first attempt failed? A timeout tells us only what the caller saw.</p>
-</details>
-
-<p><img src="./assets/chart.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
-
-<p><img src="https://raw.githubusercontent.com/m-negahi/toast-fly/main/public/plane.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/m-negahi/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with RTL and LTR support, promise updates, keyboard controls and scoped CSS. <a href="https://spirket.github.io/toast-fly/playground/">Try the playground →</a></p>
-
-<details>
-<summary>Retired projects</summary>
-<p><strong>Next.js Modular Middleware</strong> is deprecated. <a href="https://github.com/m-negahi/nextjs-modular-middleware#migration">Migrate to native Next.js Proxy or Middleware</a>.</p>
-</details>
-
-<h2><img src="./assets/contribute.svg" height="25" align="center" alt=""> Open Source Contributions</h2>
-
-<p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong>My merged Laravel pull requests</strong></p>
-
-<p><img src="./assets/laravel.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/laravel/framework/pull/63096">Framework #63096</a></strong> — I fixed a bug that made <code>cursorPaginate()</code> repeat rows in queries with <code>orWhere</code>.</p>
-
-<p><img src="./assets/php.svg" height="22" align="center" alt=""> <strong><a href="https://github.com/laravel/passport/pull/1727">Passport #1727</a></strong> — I fixed a Laravel 11 type error when the configured session lifetime was a string.</p>
+<p><img src="./assets/php.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/passport/pull/1727">Passport #1727</a></strong> — I fixed a Laravel 11 type error when the configured session lifetime was a string.</p>
 
 <details>
 <summary>How six posts could trap a reader on the second page</summary>
@@ -69,11 +36,11 @@
 <p>The reader now sees <code>[1, 2]</code>, <code>[3, 4]</code> and <code>[5, 6]</code>. <a href="https://github.com/laravel/framework/pull/63096/files">Code and regression tests</a> · <a href="https://github.com/laravel/framework/pulls?q=is%3Apr+author%3Am-negahi">My other framework PRs</a></p>
 </details>
 
-<h3><img src="./assets/rust.svg" height="21" align="center" alt=""> Livewire Rust</h3>
+<h3><img src="./assets/rust.svg" height="21" align="absmiddle" alt=""> Livewire Rust</h3>
 
-<p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/3">Nested components #3</a></strong> — I reproduced a bug that reset a child component’s state whenever its parent updated. The maintainer merged my regression test with a fix that gives each child a stable key.</p>
+<p><img src="./assets/merge.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/3">Nested components #3</a></strong> — I reproduced a bug that reset a child component’s state whenever its parent updated. The maintainer merged my regression test with a fix that gives each child a stable key.</p>
 
-<p><img src="./assets/merge.svg" height="20" align="center" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/4">Query strings #4</a></strong> — I fixed how pages read their own URL when you follow a link. String fields now keep values like <code>2024</code> and <code>true</code> as text.</p>
+<p><img src="./assets/merge.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/4">Query strings #4</a></strong> — I fixed how pages read their own URL when you follow a link. String fields now keep values like <code>2024</code> and <code>true</code> as text.</p>
 
 <h3>Laravel Go &amp; Rust</h3>
 
@@ -90,9 +57,11 @@
   </picture>
 </p>
 
-<p><img src="./assets/db.svg" height="21" align="center" alt=""> <strong><a href="https://github.com/laravel/go-framework/issues/790">A transaction retry skipped an order update</a></strong> — The database rolled back, but the model still thought the order was paid. On retry it skipped the write. <a href="https://github.com/laravel/go-framework/pull/823">Go fix</a> · <a href="https://github.com/laravel/rust-framework/pull/1426">Rust fix</a></p>
+<p><img src="./assets/db.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/go-framework/issues/790">A transaction retry skipped an order update</a></strong> — The database rolled back, but the model still thought the order was paid. On retry it skipped the write. <a href="https://github.com/laravel/go-framework/pull/823">Go fix</a> · <a href="https://github.com/laravel/rust-framework/pull/1426">Rust fix</a></p>
 
-<p><img src="./assets/ai.svg" height="21" align="center" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1373">Stopping an AI stream broke the next turn</a></strong> — The conversation stored a tool call without its result. The <a href="https://github.com/laravel/rust-framework/pull/1393">Rust fix</a> stores the pair together.</p>
+<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1373">Stopping an AI stream broke the next turn</a></strong> — The conversation stored a tool call without its result. The <a href="https://github.com/laravel/rust-framework/pull/1393">Rust fix</a> stores the pair together.</p>
+
+<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1637">Closing the tab erased a finished refund</a></strong> — The refund went through, but the saved conversation had no record of it, so the AI could refund the order again. The <a href="https://github.com/laravel/rust-framework/pull/1661">Rust fix</a> is in review.</p>
 
 <details>
 <summary>My reports and the 19 related pull requests</summary>
@@ -100,7 +69,7 @@
 <p><a href="https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-28">All 22 Go reports</a> · <a href="https://github.com/laravel/rust-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-28">All 15 Rust reports</a></p>
 
 <table>
-  <tr><th align="left">Issue reports</th><th><img src="./assets/go-wordmark.svg" height="21" align="center" alt=""> Go PR</th><th><img src="./assets/rust.svg" height="19" align="center" alt=""> Rust PR</th></tr>
+  <tr><th align="left">Issue reports</th><th><img src="./assets/go-wordmark.svg" height="21" align="absmiddle" alt=""> Go PR</th><th><img src="./assets/rust.svg" height="19" align="absmiddle" alt=""> Rust PR</th></tr>
   <tr><td>In-place model changes · Go <a href="https://github.com/laravel/go-framework/issues/789">#789</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/820">#820</a></td><td align="center">—</td></tr>
   <tr><td>Per-parent relationship limits · Go <a href="https://github.com/laravel/go-framework/issues/804">#804</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/822">#822</a></td><td align="center">—</td></tr>
   <tr><td>Transaction retries after rollback · Go <a href="https://github.com/laravel/go-framework/issues/790">#790</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/823">#823</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1426">#1426</a></td></tr>
@@ -118,14 +87,47 @@
 <p>Rust #1588 addresses the SQLite case in Go #907. The Go change covers all three decimal reports.</p>
 </details>
 
-<h2><img src="./assets/book.svg" height="25" align="center" alt=""> Writing &amp; documentation</h2>
+<h2><img src="./assets/box.svg" height="26" align="absmiddle" alt=""> Featured projects</h2>
 
-<p><a href="https://dev.to/mnegahi"><img src="./assets/dev.svg" alt="DEV" height="24" align="center"></a> &nbsp; <a href="https://dev.to/mnegahi/four-ways-jalali-dates-go-wrong-in-laravel-php-go-and-rust-1o9h">Four ways Jalali dates go wrong in Laravel</a></p>
-<p><a href="https://medium.com/@morteza.negahi"><img src="./assets/medium.svg" alt="Medium" height="24" align="center"></a> &nbsp; <a href="https://medium.com/@morteza.negahi/jalali-dates-in-laravel-go-and-laravel-rust-aee1c1e9609a">Jalali dates in Laravel Go and Rust</a> · <a href="https://medium.com/@morteza.negahi/change-csrf-missmatch-message-in-laravel-11-c44659f76a7d">Custom CSRF error messages in Laravel 11</a></p>
-<p><a href="https://laravel-news.com/@m-negahi"><img src="./assets/laravel-news.svg" alt="Laravel News" height="24" align="center"></a> &nbsp; <a href="https://laravel-news.com/community/laravel-jalali-persian-shamsi-dates-for-laravel-php-go-and-rust-20743">Introducing Laravel Jalali</a> · Community post</p>
-<p><a href="https://spirket.github.io/"><img src="./assets/spirket-docs.svg" alt="Spirket" height="24" align="center"></a> &nbsp; <a href="https://spirket.github.io/packages/">Package documentation and installation guides</a></p>
+<p><a href="https://github.com/spirket"><img src="./assets/spirket.png" height="22" align="absmiddle" alt=""> <strong>Spirket</strong></a> &nbsp;·&nbsp; MIT-licensed tools for Laravel and JavaScript, with interactive examples and bilingual guides.</p>
 
-<h2><img src="./assets/stack.svg" height="26" align="center" alt=""> Tech stack</h2>
+<p>
+  <img src="./assets/pay.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-pardakht">Pardakht</a></strong> — One API for 24 payment gateways and 8 buy now, pay later services.<br>
+  <img src="./assets/sms.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-payamak">Payamak</a></strong> — Send SMS through 16 providers with automatic failover.<br>
+  <img src="./assets/calendar.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-jalali">Jalali</a></strong> — Query a Persian calendar month using an index on a Gregorian date column.<br>
+  <img src="./assets/transfer.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-card-to-card">Card to Card</a></strong> — Match transfers to orders using the shop’s bank deposit messages.<br>
+  <img src="./assets/link.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-sluggable-fa">Sluggable FA</a></strong> — Turn Persian titles into stable URLs in Persian or Latin script.
+</p>
+
+<details>
+<summary>Design note · When is it safe to retry a payment or a text message?</summary>
+
+<p>Suppose a customer pays, but the gateway never answers the verification request. A cashier sees a timeout. Should they ask the customer to pay again?</p>
+
+<p><a href="https://github.com/spirket/laravel-pardakht#lost-answers"><strong>Pardakht</strong></a> records the outcome as <code>unknown</code>. A background job can verify the original payment again. If the gateway still can’t confirm the outcome, the order needs a manual check.</p>
+
+<p><a href="https://github.com/spirket/laravel-payamak#failover"><strong>Payamak</strong></a> can switch providers when one refuses a message. After a timeout, the first provider may already have sent it. By default, Payamak checks the delivery status where possible and stops if the outcome is uncertain.</p>
+
+<p><strong>For the design review</strong> — What evidence do we have that the first attempt failed? A timeout tells us only what the caller saw.</p>
+</details>
+
+<p><img src="./assets/chart.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
+
+<p><img src="https://raw.githubusercontent.com/m-negahi/toast-fly/main/public/plane.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/m-negahi/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with RTL and LTR support, promise updates, keyboard controls and scoped CSS. <a href="https://spirket.github.io/toast-fly/playground/">Try the playground →</a></p>
+
+<details>
+<summary>Retired projects</summary>
+<p><strong>Next.js Modular Middleware</strong> is deprecated. <a href="https://github.com/m-negahi/nextjs-modular-middleware#migration">Migrate to native Next.js Proxy or Middleware</a>.</p>
+</details>
+
+<h2><img src="./assets/book.svg" height="25" align="absmiddle" alt=""> Writing &amp; documentation</h2>
+
+<p><a href="https://dev.to/mnegahi"><img src="./assets/dev.svg" alt="DEV" height="24" align="absmiddle"></a> &nbsp; <a href="https://dev.to/mnegahi/four-ways-jalali-dates-go-wrong-in-laravel-php-go-and-rust-1o9h">Four ways Jalali dates go wrong in Laravel</a></p>
+<p><a href="https://medium.com/@morteza.negahi"><img src="./assets/medium.svg" alt="Medium" height="24" align="absmiddle"></a> &nbsp; <a href="https://medium.com/@morteza.negahi/jalali-dates-in-laravel-go-and-laravel-rust-aee1c1e9609a">Jalali dates in Laravel Go and Rust</a> · <a href="https://medium.com/@morteza.negahi/change-csrf-missmatch-message-in-laravel-11-c44659f76a7d">Custom CSRF error messages in Laravel 11</a></p>
+<p><a href="https://laravel-news.com/@m-negahi"><img src="./assets/laravel-news.svg" alt="Laravel News" height="24" align="absmiddle"></a> &nbsp; <a href="https://laravel-news.com/community/laravel-jalali-persian-shamsi-dates-for-laravel-php-go-and-rust-20743">Introducing Laravel Jalali</a> · Community post</p>
+<p><a href="https://spirket.github.io/"><img src="./assets/spirket-docs.svg" alt="Spirket" height="24" align="absmiddle"></a> &nbsp; <a href="https://spirket.github.io/packages/">Package documentation and installation guides</a></p>
+
+<h2><img src="./assets/stack.svg" height="26" align="absmiddle" alt=""> Tech stack</h2>
 
 <table>
   <tr>
@@ -142,14 +144,14 @@
 
 <p>See how I use these tools in <a href="https://github.com/spirket/laravel-jalali/blob/main/.github/workflows/tests.yml">Jalali’s CI workflow</a>.</p>
 
-<p><img src="./assets/db.svg" height="20" align="center" alt=""> <strong>Data</strong> &nbsp; PostgreSQL · MySQL · SQLite · MongoDB · Redis · InfluxDB</p>
-<p><img src="./assets/ai.svg" height="20" align="center" alt=""> <strong>AI</strong> &nbsp; Laravel AI SDK · Tool calling · Streaming · Conversation history</p>
-<p><img src="./assets/docker.svg" height="21" align="center" alt=""> <strong>Infrastructure</strong> &nbsp; Linux · Docker · Kubernetes · GitHub Actions</p>
+<p><img src="./assets/db.svg" height="20" align="absmiddle" alt=""> <strong>Data</strong> &nbsp; PostgreSQL · MySQL · SQLite · MongoDB · Redis · InfluxDB</p>
+<p><img src="./assets/ai.svg" height="20" align="absmiddle" alt=""> <strong>AI</strong> &nbsp; Laravel AI SDK · Tool calling · Streaming · Conversation history</p>
+<p><img src="./assets/docker.svg" height="21" align="absmiddle" alt=""> <strong>Infrastructure</strong> &nbsp; Linux · Docker · Kubernetes · GitHub Actions</p>
 
 <details>
 <summary>Other frameworks and frontend tools</summary>
 
-<p><img src="./assets/go-wordmark.svg" height="24" align="center" alt=""> <strong>Go</strong> &nbsp; Gin · Echo · Fiber</p>
-<p><img src="./assets/fastapi.svg" height="20" align="center" alt=""> <strong>Python</strong> &nbsp; FastAPI</p>
-<p><img src="./assets/tailwindcss.svg" height="20" align="center" alt=""> <strong>Frontend</strong> &nbsp; Next.js · Nuxt.js · React · Tailwind CSS</p>
+<p><img src="./assets/go-wordmark.svg" height="24" align="absmiddle" alt=""> <strong>Go</strong> &nbsp; Gin · Echo · Fiber</p>
+<p><img src="./assets/fastapi.svg" height="20" align="absmiddle" alt=""> <strong>Python</strong> &nbsp; FastAPI</p>
+<p><img src="./assets/tailwindcss.svg" height="20" align="absmiddle" alt=""> <strong>Frontend</strong> &nbsp; Next.js · Nuxt.js · React · Tailwind CSS</p>
 </details>
