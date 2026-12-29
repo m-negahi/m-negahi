@@ -132,7 +132,11 @@
 
 <p><strong><a href="https://github.com/m-negahi/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with promise updates, confirmation buttons and RTL support.<br> <a href="https://spirket.github.io/toast-fly/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/toast-fly">npm</a> · <a href="https://spirket.github.io/toast-fly/#play">Playground</a></p>
 
+[![Success, error, confirmation and custom icon notifications in Light, Midnight and Peach](https://spirket.github.io/package-media/toast-fly-variants.png)](https://spirket.github.io/toast-fly/#play)
+
 <p><strong><a href="https://github.com/spirket/datewheel">Datewheel</a></strong> &nbsp;·&nbsp; Date, time and range pickers for React and Vue with calendar grids, scrolling wheels and time zone conversion.<br> <a href="https://spirket.github.io/datewheel/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/datewheel">npm</a> · <a href="https://spirket.github.io/datewheel/#play">Playground</a></p>
+
+[![Light date range calendar and dark date and time wheels](https://spirket.github.io/package-media/datewheel-variants.png)](https://spirket.github.io/datewheel/#play)
 
 <details>
 <summary>Retired projects</summary>
