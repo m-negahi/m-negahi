@@ -24,7 +24,7 @@
 
 <p><img src="./assets/laravel.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/framework/pull/63096">Framework #63096</a></strong> — I fixed a bug that made <code>cursorPaginate()</code> repeat rows in queries with <code>orWhere</code>.</p>
 
-<p><img src="./assets/php.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/passport/pull/1727">Passport #1727</a></strong> — I fixed a Laravel 11 type error when the configured session lifetime was a string.</p>
+<p><img src="./assets/php.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/passport/pull/1727">Passport #1727</a></strong> — I fixed a Laravel 11 type error when the configured session lifetime was a string. Released in <a href="https://github.com/laravel/passport/releases/tag/v12.0.1">Passport v12.0.1</a>.</p>
 
 <details>
 <summary>How six posts could trap a reader on the second page</summary>
@@ -38,13 +38,14 @@
 
 <h3><img src="./assets/rust.svg" height="21" align="absmiddle" alt=""> Livewire Rust</h3>
 
-<p><img src="./assets/merge.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/3">Nested components #3</a></strong> — I reproduced a bug that reset a child component’s state whenever its parent updated. The maintainer merged my regression test with a fix that gives each child a stable key.</p>
+<p>The <a href="https://github.com/sdbruder/livewire-rust/releases/tag/v0.1.23"><strong>v0.1.23 release notes</strong></a> credit me for reporting two bugs and contributing regression tests. Both fixes shipped in that release.</p>
 
-<p><img src="./assets/merge.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/4">Query strings #4</a></strong> — I fixed how pages read their own URL when you follow a link. String fields now keep values like <code>2024</code> and <code>true</code> as text.</p>
+<p><img src="./assets/merge.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/3">Nested components #3</a></strong> — A child component without an explicit key now keeps its state when the parent updates.<br>
+<img src="./assets/merge.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/sdbruder/livewire-rust/pull/4">Query strings #4</a></strong> — Pages now read their own query string instead of the referring page’s. Text fields keep values like <code>2024</code> and <code>true</code> as strings.</p>
 
 <h3>Laravel Go &amp; Rust</h3>
 
-<p>I reported bugs in database queries and AI conversations with small examples the Laravel team could reproduce. The figures cover December 1–28, 2026 and include fixes, ports and documentation changes.</p>
+<p>Between December 1 and 27, 2026, the Laravel team merged <strong>19 PRs linked to my reports</strong>. Sixteen fixes shipped in v0.6.0 and v0.7.0 across <a href="https://github.com/laravel/go-framework/blob/v0.7.0/CHANGELOG.md">Laravel Go</a> and <a href="https://github.com/laravel/rust-framework/blob/v0.7.0/CHANGELOG.md">Laravel Rust</a>. The other three PRs updated the docs.</p>
 
 <p align="center">
   <picture>
@@ -61,12 +62,10 @@
 
 <p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1373">Stopping an AI stream broke the next turn</a></strong> — The conversation stored a tool call without its result. The <a href="https://github.com/laravel/rust-framework/pull/1393">Rust fix</a> stores the pair together.</p>
 
-<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1637">Closing the tab erased a finished refund</a></strong> — The refund went through, but the saved conversation had no record of it, so the AI could refund the order again. The <a href="https://github.com/laravel/rust-framework/pull/1661">Rust fix</a> is in review.</p>
-
 <details>
-<summary>My reports and the 19 related pull requests</summary>
+<summary>Match each report to the merged PRs</summary>
 
-<p><a href="https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-28">All 22 Go reports</a> · <a href="https://github.com/laravel/rust-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-28">All 15 Rust reports</a></p>
+<p><a href="https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-27">All 22 Go reports</a> · <a href="https://github.com/laravel/rust-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-27">All 15 Rust reports</a></p>
 
 <table>
   <tr><th align="left">Issue reports</th><th><img src="./assets/go-wordmark.svg" height="21" align="absmiddle" alt=""> Go PR</th><th><img src="./assets/rust.svg" height="19" align="absmiddle" alt=""> Rust PR</th></tr>
@@ -85,6 +84,24 @@
 </table>
 
 <p>Rust #1588 addresses the SQLite case in Go #907. The Go change covers all three decimal reports.</p>
+</details>
+
+<h3><img src="./assets/git.svg" height="21" align="absmiddle" alt=""> In review</h3>
+
+<p><img src="./assets/go-wordmark.svg" height="24" align="absmiddle" alt=""> <strong><a href="https://github.com/golang/go/pull/84466">Go standard library · net/http</a></strong> — The <code>FileServerFS</code> example returned HTTP 500 for files without an extension. My patch wraps only directories so regular files keep their <code>Seek</code> method. <a href="https://go-review.googlesource.com/c/go/+/876890">Gerrit review</a></p>
+
+<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong>Laravel AI SDK · A missing refund record</strong> — In my reproduction, the refund succeeded. Closing the tab while the receipt was still sending left the agent with no record of the refund on the next turn. The Laravel team proposed fixes for <a href="https://github.com/laravel/go-framework/pull/1064">Go</a> and <a href="https://github.com/laravel/rust-framework/pull/1661">Rust</a>.</p>
+
+<details>
+<summary>Six Laravel proposals linked to my reports</summary>
+
+<ul>
+  <li>Keep completed tool results after a disconnect · <a href="https://github.com/laravel/go-framework/issues/1042">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1064">#1064</a> · <a href="https://github.com/laravel/rust-framework/issues/1637">Rust report</a> → <a href="https://github.com/laravel/rust-framework/pull/1661">#1661</a></li>
+  <li>Keep failed jobs when retrying a cancelled batch · <a href="https://github.com/laravel/go-framework/issues/1040">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1061">#1061</a></li>
+  <li>Prevent a duplicate workflow after a retry · <a href="https://github.com/laravel/go-framework/issues/1041">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1063">#1063</a></li>
+  <li>Return tool results to the provider that took over · <a href="https://github.com/laravel/go-framework/issues/1045">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1068">#1068</a></li>
+  <li>Pause the parent agent while a delegated action awaits approval · <a href="https://github.com/laravel/rust-framework/issues/1635">Rust report</a> → <a href="https://github.com/laravel/rust-framework/pull/1659">#1659</a></li>
+</ul>
 </details>
 
 <h2><img src="./assets/box.svg" height="26" align="absmiddle" alt=""> Featured projects</h2>
