@@ -130,7 +130,9 @@
 
 <p><img src="./assets/chart.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
 
-<p><img src="https://raw.githubusercontent.com/m-negahi/toast-fly/main/public/plane.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/m-negahi/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with RTL and LTR support, promise updates, keyboard controls and scoped CSS. <a href="https://spirket.github.io/toast-fly/playground/">Try the playground →</a></p>
+<p><strong><a href="https://github.com/m-negahi/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with promise updates, confirmation buttons and RTL support.<br> <a href="https://spirket.github.io/toast-fly/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/toast-fly">npm</a> · <a href="https://spirket.github.io/toast-fly/#play">Playground</a></p>
+
+<p><strong><a href="https://github.com/spirket/datewheel">Datewheel</a></strong> &nbsp;·&nbsp; Date, time and range pickers for React and Vue with calendar grids, scrolling wheels and time zone conversion.<br> <a href="https://spirket.github.io/datewheel/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/datewheel">npm</a> · <a href="https://spirket.github.io/datewheel/#play">Playground</a></p>
 
 <details>
 <summary>Retired projects</summary>
