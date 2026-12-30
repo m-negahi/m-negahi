@@ -36,6 +36,10 @@
 <p>The reader now sees <code>[1, 2]</code>, <code>[3, 4]</code> and <code>[5, 6]</code>. <a href="https://github.com/laravel/framework/pull/63096/files">Code and regression tests</a> · <a href="https://github.com/laravel/framework/pulls?q=is%3Apr+author%3Am-negahi">My other framework PRs</a></p>
 </details>
 
+<h3>Vue</h3>
+
+<p><img src="./assets/merge.svg" height="20" align="absmiddle" alt=""> <strong><a href="https://github.com/vuejs/core/pull/16898">Vue core #16898</a></strong> — A custom array iterator now receives the value passed to <code>next(value)</code> after <code>reactive()</code> wraps the array. Before, it got <code>undefined</code>.</p>
+
 <h3><img src="./assets/rust.svg" height="21" align="absmiddle" alt=""> Livewire Rust</h3>
 
 <p>The <a href="https://github.com/sdbruder/livewire-rust/releases/tag/v0.1.23"><strong>v0.1.23 release notes</strong></a> credit me for reporting two bugs and contributing regression tests. Both fixes shipped in that release.</p>
@@ -86,23 +90,25 @@
 <p>Rust #1588 addresses the SQLite case in Go #907. The Go change covers all three decimal reports.</p>
 </details>
 
+<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/go-framework/issues/1042">A refund went missing from the conversation</a></strong> — The refund succeeded, but closing the tab while the receipt was still sending left the agent with no record of it on the next turn. <a href="https://github.com/laravel/go-framework/pull/1064">Go fix</a> · <a href="https://github.com/laravel/rust-framework/pull/1661">Rust fix</a></p>
+
+<details>
+<summary>Five more PRs merged on December 29</summary>
+
+<ul>
+  <li>Keep completed tool results after a disconnect · <a href="https://github.com/laravel/go-framework/issues/1042">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1064">#1064</a> · <a href="https://github.com/laravel/rust-framework/issues/1637">Rust report</a> → <a href="https://github.com/laravel/rust-framework/pull/1661">#1661</a></li>
+  <li>Return tool results to the provider that took over · <a href="https://github.com/laravel/go-framework/issues/1045">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1068">#1068</a></li>
+  <li>Report an error when a sub-agent’s tool needs approval, instead of dropping the request · <a href="https://github.com/laravel/rust-framework/issues/1635">Rust report</a> → <a href="https://github.com/laravel/rust-framework/pull/1659">#1659</a> · Go <a href="https://github.com/laravel/go-framework/pull/1078">#1078</a></li>
+</ul>
+</details>
+
 <h3><img src="./assets/git.svg" height="21" align="absmiddle" alt=""> In review</h3>
 
 <p><img src="./assets/go-wordmark.svg" height="24" align="absmiddle" alt=""> <strong><a href="https://github.com/golang/go/pull/84466">Go standard library · net/http</a></strong> — The <code>FileServerFS</code> example returned HTTP 500 for files without an extension. My patch wraps only directories so regular files keep their <code>Seek</code> method. <a href="https://go-review.googlesource.com/c/go/+/876890">Gerrit review</a></p>
 
-<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong>Laravel AI SDK · A missing refund record</strong> — In my reproduction, the refund succeeded. Closing the tab while the receipt was still sending left the agent with no record of the refund on the next turn. The Laravel team proposed fixes for <a href="https://github.com/laravel/go-framework/pull/1064">Go</a> and <a href="https://github.com/laravel/rust-framework/pull/1661">Rust</a>.</p>
+<p><img src="./assets/go-wordmark.svg" height="24" align="absmiddle" alt=""> <strong><a href="https://github.com/golang/go/pull/84483">Go standard library · encoding/json/jsontext</a></strong> — <code>Token.Float32</code> rounded some large integers twice and returned the neighboring <code>float32</code>. My patch rounds once. <a href="https://github.com/golang/go/issues/84502">Report</a> · <a href="https://go-review.googlesource.com/c/go/+/878221">Gerrit review</a></p>
 
-<details>
-<summary>Six Laravel proposals linked to my reports</summary>
-
-<ul>
-  <li>Keep completed tool results after a disconnect · <a href="https://github.com/laravel/go-framework/issues/1042">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1064">#1064</a> · <a href="https://github.com/laravel/rust-framework/issues/1637">Rust report</a> → <a href="https://github.com/laravel/rust-framework/pull/1661">#1661</a></li>
-  <li>Keep failed jobs when retrying a cancelled batch · <a href="https://github.com/laravel/go-framework/issues/1040">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1061">#1061</a></li>
-  <li>Prevent a duplicate workflow after a retry · <a href="https://github.com/laravel/go-framework/issues/1041">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1063">#1063</a></li>
-  <li>Return tool results to the provider that took over · <a href="https://github.com/laravel/go-framework/issues/1045">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1068">#1068</a></li>
-  <li>Pause the parent agent while a delegated action awaits approval · <a href="https://github.com/laravel/rust-framework/issues/1635">Rust report</a> → <a href="https://github.com/laravel/rust-framework/pull/1659">#1659</a></li>
-</ul>
-</details>
+<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1664">Laravel AI SDK · An approval that couldn’t be answered</a></strong> — If an earlier reply finished after a tool call paused for approval, approving the call failed with a <code>409</code>. The Laravel team proposed fixes for <a href="https://github.com/laravel/go-framework/pull/1082">Go</a> and <a href="https://github.com/laravel/rust-framework/pull/1678">Rust</a>.</p>
 
 <h2><img src="./assets/box.svg" height="26" align="absmiddle" alt=""> Featured projects</h2>
 
