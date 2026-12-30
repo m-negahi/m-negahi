@@ -6,9 +6,9 @@
 
 <p>Go, Rust &amp; PHP · <a href="https://github.com/laravel/framework/pull/63096">Laravel</a> &amp; <a href="https://github.com/vuejs/core/pull/16898">Vue Core</a> contributor · <a href="https://github.com/spirket">Spirket</a> maintainer</p>
 
-<p>I guide architecture across nine products and services at Hamrah Gold. I have <strong>10+ years in software engineering</strong>, including several years leading teams and helping AI-native companies grow.</p>
+<p>I design distributed systems for <strong>fintech and social media advertising</strong>. I build payment systems, digital wallets and tools that verify ad placements.</p>
 
-<p>I build payment systems, digital wallets and tools that verify ad placements. At <a href="https://spirket.github.io/">Spirket</a>, I maintain open-source packages for Laravel, React and Vue.</p>
+<p>I guide architecture across nine products and services. I have <strong>10+ years in software engineering</strong>, including several years leading teams and helping AI-native companies grow. At <a href="https://spirket.github.io/">Spirket</a>, I maintain open-source packages for Laravel, React and Vue.</p>
 
 <p>
   <a href="https://www.linkedin.com/in/morteza-negahi-ab6627179/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28" align="absmiddle"></a>
