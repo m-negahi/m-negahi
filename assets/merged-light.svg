@@ -1,18 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="370" height="130" viewBox="0 0 370 130" font-family="Arial, Helvetica, sans-serif" fill="#1d283b">
-  <title>19 pull requests the Laravel team merged in response, 10 in Go and 9 in Rust</title>
+  <title>24 pull requests the Laravel team merged in response from December 1 to 29, 2026, 13 in Go and 11 in Rust</title>
   <g transform="translate(7 13)" fill="none" stroke="#8250df" stroke-width="2.4">
     <circle cx="6" cy="5" r="3.3"/><circle cx="6" cy="23" r="3.3"/><circle cx="22" cy="15" r="3.3"/><path d="M6 8v12M6 8q2 7 13 7"/>
   </g>
-  <text x="44" y="35" font-size="17" font-weight="bold">19 linked PRs merged by Laravel</text>
+  <text x="44" y="35" font-size="17" font-weight="bold">24 linked PRs merged by Laravel</text>
   <g font-size="16">
     <text x="10" y="69">Go</text><text x="10" y="100">Rust</text>
     <g stroke-width="9" stroke-linecap="round">
       <path d="M67 64h225M67 95h225" stroke="#e6ebf0"/>
-      <path d="M67 64h225" stroke="#008eb8"/><path d="M67 95h202.5" stroke="#d35c22"/>
+      <path d="M67 64h225" stroke="#008eb8"/><path d="M67 95h190.4" stroke="#d35c22"/>
     </g>
     <g text-anchor="end" font-weight="bold">
-      <text x="336" y="69" fill="#008eb8">10</text>
-      <text x="336" y="100" fill="#d35c22">9</text>
+      <text x="336" y="69" fill="#008eb8">13</text>
+      <text x="336" y="100" fill="#d35c22">11</text>
     </g>
   </g>
+  <text x="10" y="123" font-size="12" fill="#4f637a">December 1–29, 2026</text>
 </svg>
