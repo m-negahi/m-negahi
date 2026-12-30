@@ -1,19 +1,21 @@
 <h1>Morteza Negahi</h1>
 
-<img align="right" width="29%" src="./assets/architecture.svg" alt="">
+<img align="right" width="25%" src="./assets/distributed-systems.svg" alt="">
 
-<p><strong>Backend Engineer</strong> &nbsp;·&nbsp; <img src="./assets/laravel.svg" height="19" align="absmiddle" alt="">&nbsp;<strong>Laravel&nbsp;Contributor</strong></p>
+<p><strong>Technical Lead | Software Architecture &amp; Distributed Systems</strong></p>
 
-<p>I’ve spent <strong>15 years building software</strong>, including several years leading engineering teams and helping AI-native companies grow.</p>
+<p>Go, Rust &amp; PHP · <a href="https://github.com/laravel/framework/pull/63096">Laravel</a> &amp; <a href="https://github.com/vuejs/core/pull/16898">Vue Core</a> contributor · <a href="https://github.com/spirket">Spirket</a> maintainer</p>
 
-<p>I maintain <a href="https://github.com/spirket"><strong>Spirket</strong></a>, where I build open-source Laravel and JavaScript packages in <strong>PHP, Go, Rust and TypeScript</strong>. I work on payments, messaging and the databases behind them.</p>
+<p>I guide architecture across nine products and services at Hamrah Gold. I have <strong>10+ years in software engineering</strong>, including several years leading teams and helping AI-native companies grow.</p>
+
+<p>I build payment systems, digital wallets and tools that verify ad placements. At <a href="https://spirket.github.io/">Spirket</a>, I maintain open-source packages for Laravel, React and Vue.</p>
 
 <p>
   <a href="https://www.linkedin.com/in/morteza-negahi-ab6627179/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28" align="absmiddle"></a>
   <a href="https://spirket.github.io/"><img src="./assets/spirket-docs.svg" alt="Spirket" height="28" align="absmiddle"></a>
   <a href="https://dev.to/mnegahi"><img src="./assets/dev.svg" alt="DEV" height="28" align="absmiddle"></a>
   <a href="https://medium.com/@morteza.negahi"><img src="./assets/medium.svg" alt="Medium" height="28" align="absmiddle"></a>
-  <a href="mailto:morteza.negahi.bu@gmail.com"><img src="./assets/email.svg" alt="Email" height="28" align="absmiddle"></a>
+  <a href="mailto:morteza.negahi@gmail.com">morteza.negahi@gmail.com</a>
 </p>
 
 <p><a href="#user-content--open-source-contributions">Contributions</a> &nbsp;·&nbsp; <a href="#user-content--featured-projects">Projects</a> &nbsp;·&nbsp; <a href="#user-content--writing--documentation">Writing</a> &nbsp;·&nbsp; <a href="#user-content--tech-stack">Stack</a></p>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 258" fill="none">
+  <title>Distributed services connected across three layers</title>
+  <defs>
+    <path id="plane" d="M25 0 140-52 255 0 140 52Z"/>
+    <g id="service" stroke="#1b3447" stroke-width="2.1">
+      <path d="M-21-3V4L0 14 21 4V-3" fill="#c1d9d4"/>
+      <path d="M0 7V14M-21-3 0-13 21-3 0 7Z" fill="#fffdf8"/>
+    </g>
+    <g id="tier">
+      <use xlink:href="#plane" fill="#f9f6ef" stroke="#243c50" stroke-width="2.3"/>
+      <path d="M88 0 140-24 192 0 140 24Z" stroke="#28736b" stroke-width="2.5"/>
+      <path d="M140-24V24" stroke="#28736b" stroke-width="2.5"/>
+      <use xlink:href="#service" x="88"/>
+      <use xlink:href="#service" x="192"/>
+      <use xlink:href="#service" x="140" y="-24"/>
+      <use xlink:href="#service" x="140" y="24"/>
+      <circle r="5" fill="#c64b35" stroke="#f9f6ef" stroke-width="2"/>
+    </g>
+    <g id="link" stroke="#182b42" stroke-width="1.7">
+      <path d="M134-3 140-6 146-3V18L140 21 134 18Z" fill="#c64b35"/>
+      <path d="M140 21V0L146-3M140 0 134-3"/>
+    </g>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 58V200M255 58V200M140 1V256" stroke="#89969c" stroke-dasharray="3 5" stroke-width="1.5"/>
+    <use xlink:href="#tier" y="200"/>
+    <use xlink:href="#link" y="182"/>
+    <use xlink:href="#tier" y="129"/>
+    <use xlink:href="#link" y="111"/>
+    <use xlink:href="#tier" y="58"/>
+  </g>
+</svg>
