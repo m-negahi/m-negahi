@@ -49,16 +49,16 @@
 
 <h3>Laravel Go &amp; Rust</h3>
 
-<p>Between December 1 and 27, 2026, the Laravel team merged <strong>19 PRs linked to my reports</strong>. Sixteen fixes shipped in v0.6.0 and v0.7.0 across <a href="https://github.com/laravel/go-framework/blob/v0.7.0/CHANGELOG.md">Laravel Go</a> and <a href="https://github.com/laravel/rust-framework/blob/v0.7.0/CHANGELOG.md">Laravel Rust</a>. The other three PRs updated the docs.</p>
+<p>Between December 1 and 29, 2026, the Laravel team merged <strong>24 PRs linked to my reports</strong>. Sixteen fixes shipped in v0.6.0 and v0.7.0 across <a href="https://github.com/laravel/go-framework/blob/v0.7.0/CHANGELOG.md">Laravel Go</a> and <a href="https://github.com/laravel/rust-framework/blob/v0.7.0/CHANGELOG.md">Laravel Rust</a>. Three PRs updated the docs, and the five merged on December 29 aren’t in a release yet.</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/reports-dark.svg">
-    <img src="./assets/reports-light.svg" width="370" alt="I filed 37 reports, 22 in Laravel Go and 15 in Laravel Rust.">
+    <img src="./assets/reports-light.svg" width="370" alt="I filed 39 reports from December 1 to 29, 2026, 23 in Laravel Go and 16 in Laravel Rust.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/merged-dark.svg">
-    <img src="./assets/merged-light.svg" width="370" alt="The Laravel team merged 19 linked pull requests, 10 in Go and 9 in Rust.">
+    <img src="./assets/merged-light.svg" width="370" alt="The Laravel team merged 24 linked pull requests from December 1 to 29, 2026, 13 in Go and 11 in Rust.">
   </picture>
 </p>
 
@@ -66,10 +66,12 @@
 
 <p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1373">Stopping an AI stream broke the next turn</a></strong> — The conversation stored a tool call without its result. The <a href="https://github.com/laravel/rust-framework/pull/1393">Rust fix</a> stores the pair together.</p>
 
+<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/go-framework/issues/1042">A refund went missing from the conversation</a></strong> — The refund succeeded, but closing the tab while the receipt was still sending left the agent with no record of it on the next turn. <a href="https://github.com/laravel/go-framework/pull/1064">Go fix</a> · <a href="https://github.com/laravel/rust-framework/pull/1661">Rust fix</a></p>
+
 <details>
 <summary>Match each report to the merged PRs</summary>
 
-<p><a href="https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-27">All 22 Go reports</a> · <a href="https://github.com/laravel/rust-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-27">All 15 Rust reports</a></p>
+<p><a href="https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-29">Go reports</a> · <a href="https://github.com/laravel/rust-framework/issues?q=is%3Aissue+author%3Am-negahi+created%3A2026-12-01..2026-12-29">Rust reports</a>. Each list also shows one duplicate, which I left out of the count.</p>
 
 <table>
   <tr><th align="left">Issue reports</th><th><img src="./assets/go-wordmark.svg" height="21" align="absmiddle" alt=""> Go PR</th><th><img src="./assets/rust.svg" height="19" align="absmiddle" alt=""> Rust PR</th></tr>
@@ -85,21 +87,12 @@
   <tr><td>Repaired tool calls · Rust <a href="https://github.com/laravel/rust-framework/issues/1360">#1360</a></td><td align="center">—</td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1397">#1397</a></td></tr>
   <tr><td>Distinct models after a join · Rust <a href="https://github.com/laravel/rust-framework/issues/1302">#1302</a>, <a href="https://github.com/laravel/rust-framework/issues/1301">#1301</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/815">#815</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1417">#1417</a></td></tr>
   <tr><td>Tool authorization guide · Rust <a href="https://github.com/laravel/rust-framework/issues/1477">#1477</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/919">#919</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1508">#1508</a></td></tr>
+  <tr><td>Completed tool results after a disconnect · Go <a href="https://github.com/laravel/go-framework/issues/1042">#1042</a>, Rust <a href="https://github.com/laravel/rust-framework/issues/1637">#1637</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/1064">#1064</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1661">#1661</a></td></tr>
+  <tr><td>Failover after a tool call · Go <a href="https://github.com/laravel/go-framework/issues/1045">#1045</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/1068">#1068</a></td><td align="center">—</td></tr>
+  <tr><td>Approvals inside sub-agents · Rust <a href="https://github.com/laravel/rust-framework/issues/1635">#1635</a></td><td align="center"><a href="https://github.com/laravel/go-framework/pull/1078">#1078</a></td><td align="center"><a href="https://github.com/laravel/rust-framework/pull/1659">#1659</a></td></tr>
 </table>
 
 <p>Rust #1588 addresses the SQLite case in Go #907. The Go change covers all three decimal reports.</p>
-</details>
-
-<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/go-framework/issues/1042">A refund went missing from the conversation</a></strong> — The refund succeeded, but closing the tab while the receipt was still sending left the agent with no record of it on the next turn. <a href="https://github.com/laravel/go-framework/pull/1064">Go fix</a> · <a href="https://github.com/laravel/rust-framework/pull/1661">Rust fix</a></p>
-
-<details>
-<summary>Five more PRs merged on December 29</summary>
-
-<ul>
-  <li>Keep completed tool results after a disconnect · <a href="https://github.com/laravel/go-framework/issues/1042">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1064">#1064</a> · <a href="https://github.com/laravel/rust-framework/issues/1637">Rust report</a> → <a href="https://github.com/laravel/rust-framework/pull/1661">#1661</a></li>
-  <li>Return tool results to the provider that took over · <a href="https://github.com/laravel/go-framework/issues/1045">Go report</a> → <a href="https://github.com/laravel/go-framework/pull/1068">#1068</a></li>
-  <li>Report an error when a sub-agent’s tool needs approval, instead of dropping the request · <a href="https://github.com/laravel/rust-framework/issues/1635">Rust report</a> → <a href="https://github.com/laravel/rust-framework/pull/1659">#1659</a> · Go <a href="https://github.com/laravel/go-framework/pull/1078">#1078</a></li>
-</ul>
 </details>
 
 <h3><img src="./assets/git.svg" height="21" align="absmiddle" alt=""> In review</h3>
