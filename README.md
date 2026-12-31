@@ -107,13 +107,68 @@
 
 <p><a href="https://github.com/spirket"><img src="./assets/spirket.png" height="22" align="absmiddle" alt=""> <strong>Spirket</strong></a> &nbsp;·&nbsp; MIT-licensed tools for Laravel and JavaScript, with interactive examples and bilingual guides.</p>
 
-<p>
-  <img src="./assets/pay.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-pardakht">Pardakht</a></strong> — One API for 24 payment gateways and 8 buy now, pay later services.<br>
-  <img src="./assets/sms.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-payamak">Payamak</a></strong> — Send SMS through 16 providers with automatic failover.<br>
-  <img src="./assets/calendar.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-jalali">Jalali</a></strong> — Query a Persian calendar month using an index on a Gregorian date column.<br>
-  <img src="./assets/transfer.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-card-to-card">Card to Card</a></strong> — Match transfers to orders using the shop’s bank deposit messages.<br>
-  <img src="./assets/link.svg" height="21" align="absmiddle" alt="">&nbsp; <strong><a href="https://github.com/spirket/laravel-sluggable-fa">Sluggable FA</a></strong> — Turn Persian titles into stable URLs in Persian or Latin script.
-</p>
+<h3>Laravel · PHP, Go and Rust</h3>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/laravel-pardakht"><img src="./assets/cover-pardakht.png" alt="A payment that times out stays unknown until a second check verifies it"></a><br>
+      <strong><a href="https://github.com/spirket/laravel-pardakht">Pardakht</a></strong><br>
+      One API for 24 payment gateways and 8 buy now, pay later services.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/laravel-payamak"><img src="./assets/cover-payamak.png" alt="A message declined by one provider is sent by the next"></a><br>
+      <strong><a href="https://github.com/spirket/laravel-payamak">Payamak</a></strong><br>
+      Send SMS through 16 providers with automatic failover.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/laravel-jalali"><img src="./assets/cover-jalali.png" alt="A Persian calendar showing Dey 1405"></a><br>
+      <strong><a href="https://github.com/spirket/laravel-jalali">Jalali</a></strong><br>
+      Query a Persian calendar month using an index on a Gregorian date column.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/laravel-card-to-card"><img src="./assets/cover-card-to-card.png" alt="A bank deposit message marks an order as paid"></a><br>
+      <strong><a href="https://github.com/spirket/laravel-card-to-card">Card to Card</a></strong><br>
+      Match transfers to orders using the shop’s bank deposit messages.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/laravel-sluggable-fa"><img src="./assets/cover-sluggable-fa.png" alt="A Persian title turned into a Persian slug and a Finglish slug"></a><br>
+      <strong><a href="https://github.com/spirket/laravel-sluggable-fa">Sluggable FA</a></strong><br>
+      Turn Persian titles into stable URLs in Persian or Latin script.
+    </td>
+    <td width="33%" align="center">
+      <strong><a href="https://spirket.github.io/packages/">All packages and guides</a></strong><br>
+      In English and Persian
+    </td>
+  </tr>
+</table>
+
+<h3>JavaScript · React and Vue</h3>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/toast-fly"><img src="https://spirket.github.io/package-media/toast-fly.png" alt="Three stacked Toast Fly notifications"></a><br>
+      <strong><a href="https://github.com/spirket/toast-fly">Toast Fly</a></strong><br>
+      Notifications with promise updates, confirmation buttons and RTL support.<br>
+      <a href="https://spirket.github.io/toast-fly/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/toast-fly">npm</a> · <a href="https://spirket.github.io/toast-fly/#play">Playground</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/datewheel"><img src="https://spirket.github.io/package-media/datewheel.png" alt="A Datewheel calendar with a date range selected"></a><br>
+      <strong><a href="https://github.com/spirket/datewheel">Datewheel</a></strong><br>
+      Date, time and range pickers with calendar grids and scrolling wheels.<br>
+      <a href="https://spirket.github.io/datewheel/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/datewheel">npm</a> · <a href="https://spirket.github.io/datewheel/#play">Playground</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/tour"><img src="./assets/cover-tour.png" alt="A Tour step pointing at a search box on a map"></a><br>
+      <strong><a href="https://github.com/spirket/tour">Tour</a></strong><br>
+      Product tours that move on when the user clicks the target or a Next button.<br>
+      <a href="https://spirket.github.io/tour/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/tour">npm</a> · <a href="https://spirket.github.io/tour/#play">Playground</a>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary>Design note · When is it safe to retry a payment or a text message?</summary>
@@ -128,18 +183,6 @@
 </details>
 
 <p><img src="./assets/chart.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
-
-<p><strong><a href="https://github.com/spirket/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with promise updates, confirmation buttons and RTL support.<br> <a href="https://spirket.github.io/toast-fly/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/toast-fly">npm</a> · <a href="https://spirket.github.io/toast-fly/#play">Playground</a></p>
-
-[![Success, error, confirmation and custom icon notifications in Light, Midnight and Peach](https://spirket.github.io/package-media/toast-fly-variants.png)](https://spirket.github.io/toast-fly/#play)
-
-<p><strong><a href="https://github.com/spirket/datewheel">Datewheel</a></strong> &nbsp;·&nbsp; Date, time and range pickers for React and Vue with calendar grids, scrolling wheels and time zone conversion.<br> <a href="https://spirket.github.io/datewheel/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/datewheel">npm</a> · <a href="https://spirket.github.io/datewheel/#play">Playground</a></p>
-
-[![Light date range calendar and dark date and time wheels](https://spirket.github.io/package-media/datewheel-variants.png)](https://spirket.github.io/datewheel/#play)
-
-<p><strong><a href="https://github.com/spirket/tour">Tour</a></strong> &nbsp;·&nbsp; Guided product tours for React, Vue and plain JavaScript. Each step moves on when the user clicks the target or a Next button.<br> <a href="https://spirket.github.io/tour/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/tour">npm</a> · <a href="https://spirket.github.io/tour/#play">Playground</a></p>
-
-[![Interactive map tour advancing through Route and Save](https://raw.githubusercontent.com/spirket/tour/main/site/tour.gif)](https://spirket.github.io/tour/#play)
 
 <details>
 <summary>Retired projects</summary>
