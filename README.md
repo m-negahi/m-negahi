@@ -6,9 +6,15 @@
 
 <p>Go, Rust &amp; PHP · <a href="https://github.com/laravel/framework/pull/63096">Laravel</a> &amp; <a href="https://github.com/vuejs/core/pull/16898">Vue Core</a> contributor · <a href="https://github.com/spirket">Spirket</a> maintainer</p>
 
-<p>I design distributed systems for <strong>fintech and social media advertising</strong>. I build payment systems, digital wallets and tools that verify ad placements.</p>
+<p>I design and build platforms for <strong>fintech, influencer marketing and e-commerce</strong>:</p>
 
-<p>I guide architecture across nine products and services. I have <strong>10+ years in software engineering</strong>, including several years leading teams and helping AI-native companies grow. At <a href="https://spirket.github.io/">Spirket</a>, I maintain open-source packages for Laravel, React and Vue.</p>
+<ul>
+  <li><strong>Fintech:</strong> gold trading with live prices, digital currency exchange, lending and installment credit, payments and digital wallets</li>
+  <li><strong>Influencer marketing:</strong> platforms that connect brands with creators, and tools that verify ad placements</li>
+  <li><strong>E-commerce:</strong> online stores for electronics and gold jewelry</li>
+</ul>
+
+<p>I have <strong>10+ years in software engineering</strong>, including several years leading teams and helping AI-native companies grow. I guide architecture across nine products and services. At <a href="https://spirket.github.io/">Spirket</a>, I maintain open-source packages for Laravel, React and Vue.</p>
 
 <p>
   <a href="https://www.linkedin.com/in/morteza-negahi-ab6627179/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="28" align="absmiddle"></a>
