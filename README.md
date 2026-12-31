@@ -174,6 +174,28 @@
       <a href="https://spirket.github.io/tour/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/tour">npm</a> · <a href="https://spirket.github.io/tour/#play">Playground</a>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/cardface"><img src="https://spirket.github.io/package-media/cardface-cover.png" alt="Two bank cards drawn from their numbers"></a><br>
+      <strong><a href="https://github.com/spirket/cardface">Cardface</a></strong><br>
+      Bank cards for payment forms. The network and bank appear as the user types.<br>
+      <a href="https://spirket.github.io/cardface/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/cardface">npm</a> · <a href="https://spirket.github.io/cardface/#try">Playground</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/spirket/flow"><img src="https://spirket.github.io/package-media/flow-cover.png" alt="A flowchart with one decision and two outcomes"></a><br>
+      <strong><a href="https://github.com/spirket/flow">Flow</a></strong><br>
+      Flowcharts and org charts from your data, with automatic layout and search.<br>
+      <a href="https://spirket.github.io/flow/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/flow">npm</a> · <a href="https://spirket.github.io/flow/#play">Playground</a>
+    </td>
+    <td width="33%" align="center">
+      <strong>Next.js and Nuxt guides</strong><br>
+      Toast Fly · <a href="https://spirket.github.io/toast-fly/nextjs/">Next.js</a> · <a href="https://spirket.github.io/toast-fly/nuxt/">Nuxt</a><br>
+      Datewheel · <a href="https://spirket.github.io/datewheel/nextjs/">Next.js</a> · <a href="https://spirket.github.io/datewheel/nuxt/">Nuxt</a><br>
+      Tour · <a href="https://spirket.github.io/tour/nextjs/">Next.js</a> · <a href="https://spirket.github.io/tour/nuxt/">Nuxt</a><br>
+      Cardface · <a href="https://spirket.github.io/cardface/docs/#nextjs">Next.js</a> · <a href="https://spirket.github.io/cardface/docs/#nuxt">Nuxt</a><br>
+      Flow · <a href="https://spirket.github.io/flow/docs/#nextjs">Next.js</a> · <a href="https://spirket.github.io/flow/docs/#nuxt">Nuxt</a>
+    </td>
+  </tr>
 </table>
 
 <details>
