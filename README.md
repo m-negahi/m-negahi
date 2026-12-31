@@ -103,8 +103,6 @@
 
 <p><img src="./assets/go-wordmark.svg" height="24" align="absmiddle" alt=""> <strong><a href="https://github.com/golang/go/pull/84483">Go standard library · encoding/json/jsontext</a></strong> — <code>Token.Float32</code> rounded some large integers twice and returned the neighboring <code>float32</code>. My patch rounds once. <a href="https://github.com/golang/go/issues/84502">Report</a> · <a href="https://go-review.googlesource.com/c/go/+/878221">Gerrit review</a></p>
 
-<p><img src="./assets/ai.svg" height="21" align="absmiddle" alt=""> <strong><a href="https://github.com/laravel/rust-framework/issues/1664">Laravel AI SDK · An approval that couldn’t be answered</a></strong> — If an earlier reply finished after a tool call paused for approval, approving the call failed with a <code>409</code>. The Laravel team proposed fixes for <a href="https://github.com/laravel/go-framework/pull/1082">Go</a> and <a href="https://github.com/laravel/rust-framework/pull/1678">Rust</a>.</p>
-
 <h2><img src="./assets/box.svg" height="26" align="absmiddle" alt=""> Featured projects</h2>
 
 <p><a href="https://github.com/spirket"><img src="./assets/spirket.png" height="22" align="absmiddle" alt=""> <strong>Spirket</strong></a> &nbsp;·&nbsp; MIT-licensed tools for Laravel and JavaScript, with interactive examples and bilingual guides.</p>
@@ -131,13 +129,17 @@
 
 <p><img src="./assets/chart.svg" height="22" align="absmiddle" alt=""> <strong><a href="https://github.com/m-negahi/gold-priceboard">Gold PriceBoard</a></strong> &nbsp;·&nbsp; A live dashboard and API for gold and silver prices. It compares quotes across sources, flags stale prices and falls back to PostgreSQL if the Redis feed stalls.</p>
 
-<p><strong><a href="https://github.com/m-negahi/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with promise updates, confirmation buttons and RTL support.<br> <a href="https://spirket.github.io/toast-fly/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/toast-fly">npm</a> · <a href="https://spirket.github.io/toast-fly/#play">Playground</a></p>
+<p><strong><a href="https://github.com/spirket/toast-fly">Toast Fly</a></strong> &nbsp;·&nbsp; React and Vue notifications with promise updates, confirmation buttons and RTL support.<br> <a href="https://spirket.github.io/toast-fly/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/toast-fly">npm</a> · <a href="https://spirket.github.io/toast-fly/#play">Playground</a></p>
 
 [![Success, error, confirmation and custom icon notifications in Light, Midnight and Peach](https://spirket.github.io/package-media/toast-fly-variants.png)](https://spirket.github.io/toast-fly/#play)
 
 <p><strong><a href="https://github.com/spirket/datewheel">Datewheel</a></strong> &nbsp;·&nbsp; Date, time and range pickers for React and Vue with calendar grids, scrolling wheels and time zone conversion.<br> <a href="https://spirket.github.io/datewheel/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/datewheel">npm</a> · <a href="https://spirket.github.io/datewheel/#play">Playground</a></p>
 
 [![Light date range calendar and dark date and time wheels](https://spirket.github.io/package-media/datewheel-variants.png)](https://spirket.github.io/datewheel/#play)
+
+<p><strong><a href="https://github.com/spirket/tour">Tour</a></strong> &nbsp;·&nbsp; Guided product tours for React, Vue and plain JavaScript. Each step moves on when the user clicks the target or a Next button.<br> <a href="https://spirket.github.io/tour/">Website</a> · <a href="https://www.npmjs.com/package/@spirket/tour">npm</a> · <a href="https://spirket.github.io/tour/#play">Playground</a></p>
+
+[![Interactive map tour advancing through Route and Save](https://raw.githubusercontent.com/spirket/tour/main/site/tour.gif)](https://spirket.github.io/tour/#play)
 
 <details>
 <summary>Retired projects</summary>
